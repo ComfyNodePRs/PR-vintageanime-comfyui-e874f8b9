@@ -1,0 +1,6402 @@
+{
+  "series": [
+    {
+      "label": "Aim for the Ace!: The Movie",
+      "prompt": "aim for the ace!",
+      "year": 1979,
+      "hires": true,
+      "designer": "akio sugino"
+    },
+    {
+      "label": "Angel",
+      "prompt": "angel",
+      "year": 1979,
+      "hires": false,
+      "designer": "shingo araki"
+    },
+    {
+      "label": "Anne of Green Gables",
+      "prompt": "anne of green gables",
+      "year": 1979,
+      "hires": true,
+      "designer": "yoshifumi kondou"
+    },
+    {
+      "label": "Aoi Taiken",
+      "prompt": "aoi taiken",
+      "year": 1984,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Appleseed (BD)",
+      "prompt": "appleseed",
+      "year": 1988,
+      "hires": true,
+      "designer": "yumiko horazawa"
+    },
+    {
+      "label": "Appleseed (DVD)",
+      "prompt": "appleseed",
+      "year": 1988,
+      "hires": false,
+      "designer": "yumiko horazawa"
+    },
+    {
+      "label": "Armored Fleet Dairugger XV",
+      "prompt": "armored fleet dairugger xv",
+      "year": 1982,
+      "hires": false,
+      "designer": "shigetaka kiyoyama"
+    },
+    {
+      "label": "Balthus: Tia's Radiance",
+      "prompt": "balthus",
+      "year": 1988,
+      "hires": false,
+      "designer": "satoshi urushihara"
+    },
+    {
+      "label": "Battle Royal High School",
+      "prompt": "battle royal high school",
+      "year": 1987,
+      "hires": false,
+      "designer": "nobuteru yuuki"
+    },
+    {
+      "label": "Birth",
+      "prompt": "birth",
+      "year": 1984,
+      "hires": false,
+      "designer": "yoshinori kanada"
+    },
+    {
+      "label": "Black Magic M-66",
+      "prompt": "black magic m-66",
+      "year": 1987,
+      "hires": false,
+      "designer": "hiroyuki kitakubo"
+    },
+    {
+      "label": "Body Jack: Tanoshii Yutai Ridatsu",
+      "prompt": "body jack",
+      "year": 1987,
+      "hires": false,
+      "designer": "tadashi shida"
+    },
+    {
+      "label": "Bouken Shite mo Ii Koro",
+      "prompt": "bouken shite mo ii koro",
+      "year": 1989,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "California Crisis: Gun Salvo",
+      "prompt": "california crisis",
+      "year": 1986,
+      "hires": false,
+      "designer": "matsuri okuda"
+    },
+    {
+      "label": "Captain Harlock Space Pirate",
+      "prompt": "captain harlock space pirate",
+      "year": 1978,
+      "hires": false,
+      "designer": "leiji matsumoto"
+    },
+    {
+      "label": "Castle in the Sky",
+      "prompt": "castle in the sky",
+      "year": 1986,
+      "hires": true,
+      "designer": "hayao miyazaki"
+    },
+    {
+      "label": "Cat's Eye",
+      "prompt": "cat's eye",
+      "year": 1983,
+      "hires": false,
+      "designer": "akio sugino"
+    },
+    {
+      "label": "Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "choujin densetsu urotsukidouji movie",
+      "year": 1989,
+      "hires": true,
+      "designer": "atsushi yamagata"
+    },
+    {
+      "label": "Cream Lemon Series",
+      "prompt": "cream lemon series",
+      "year": 1984,
+      "hires": false,
+      "designer": "toshiki hirano"
+    },
+    {
+      "label": "Crusher Joe: The Movie",
+      "prompt": "crusher joe",
+      "year": 1983,
+      "hires": true,
+      "designer": "yoshikazu yasuhiko"
+    },
+    {
+      "label": "Crystal Triangle",
+      "prompt": "crystal triangle",
+      "year": 1987,
+      "hires": false,
+      "designer": "toyoo ashida"
+    },
+    {
+      "label": "Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "cyborg 009",
+      "year": 1980,
+      "hires": true,
+      "designer": "yasuhiro yamauchi"
+    },
+    {
+      "label": "Demon Beast Invasion",
+      "prompt": "demon beast invasion",
+      "year": 1990,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Demon City Shinjuku",
+      "prompt": "demon city shinjuku",
+      "year": 1988,
+      "hires": true,
+      "designer": "yoshiaki kawajiri"
+    },
+    {
+      "label": "Dirty Pair (OVA)",
+      "prompt": "dirty pair (ova)",
+      "year": 1987,
+      "hires": true,
+      "designer": "tsukasa dokite"
+    },
+    {
+      "label": "Dirty Pair: Affair of Nolandia",
+      "prompt": "dirty pair",
+      "year": 1985,
+      "hires": true,
+      "designer": "tsukasa dokite"
+    },
+    {
+      "label": "Dirty Pair: Project Eden",
+      "prompt": "dirty pair",
+      "year": 1987,
+      "hires": true,
+      "designer": "tsukasa dokite"
+    },
+    {
+      "label": "Dominion Tank Police",
+      "prompt": "dominion tank police",
+      "year": 1988,
+      "hires": false,
+      "designer": "hiroki takagi"
+    },
+    {
+      "label": "Dragon Knight",
+      "prompt": "dragon knight",
+      "year": 1991,
+      "hires": true,
+      "designer": "kouichi usami"
+    },
+    {
+      "label": "Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "farewell to space battleship yamato",
+      "year": 1978,
+      "hires": true,
+      "designer": "tomonori kogawa"
+    },
+    {
+      "label": "Galaxy Express 999 (Movie)",
+      "prompt": "galaxy express 999 (movie)",
+      "year": 1979,
+      "hires": true,
+      "designer": "kazuo komatsubara"
+    },
+    {
+      "label": "Galaxy Express 999: Claire of the Glass",
+      "prompt": "galaxy express 999",
+      "year": 1980,
+      "hires": true,
+      "designer": "leiji matsumoto"
+    },
+    {
+      "label": "Galaxy Express 999: Eternal Traveler Emeraldas",
+      "prompt": "galaxy express 999",
+      "year": 1980,
+      "hires": true,
+      "designer": "leiji matsumoto"
+    },
+    {
+      "label": "Gundress",
+      "prompt": "gundress",
+      "year": 1999,
+      "hires": false,
+      "designer": "masamune shirow"
+    },
+    {
+      "label": "Guyver: Out of Control",
+      "prompt": "guyver",
+      "year": 1986,
+      "hires": false,
+      "designer": "indori bokujou"
+    },
+    {
+      "label": "Hashire Melos",
+      "prompt": "hashire melos",
+      "year": 1979,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Hyper Combat Unit Dangaioh",
+      "prompt": "hyper combat unit dangaioh",
+      "year": 1987,
+      "hires": true,
+      "designer": "toshiki hirano"
+    },
+    {
+      "label": "Kamen no Ninja Akakage",
+      "prompt": "kamen no ninja akakage",
+      "year": 1987,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Kimagure Orange Road TV Pilot",
+      "prompt": "kimagure orange road tv pilot",
+      "year": 1985,
+      "hires": false,
+      "designer": "akemi takada"
+    },
+    {
+      "label": "Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "kimagure orange road",
+      "year": 1988,
+      "hires": true,
+      "designer": "akemi takada"
+    },
+    {
+      "label": "Landlock",
+      "prompt": "landlock",
+      "year": 1996,
+      "hires": false,
+      "designer": "kazuto nakazawa"
+    },
+    {
+      "label": "Leda: The Fantastic Adventure of Yohko",
+      "prompt": "leda",
+      "year": 1985,
+      "hires": true,
+      "designer": "mutsumi inomata"
+    },
+    {
+      "label": "Legend of Lyon Flare",
+      "prompt": "legend of lyon flare",
+      "year": 1986,
+      "hires": false,
+      "designer": "toshiki hirano"
+    },
+    {
+      "label": "Lily C.A.T.",
+      "prompt": "lily c.a.t.",
+      "year": 1987,
+      "hires": false,
+      "designer": "yasuomi umetsu"
+    },
+    {
+      "label": "Lupin the 3rd Part 2",
+      "prompt": "lupin the 3rd part 2",
+      "year": 1977,
+      "hires": true,
+      "designer": "kenji kodama"
+    },
+    {
+      "label": "Macross: Do You Remember Love?",
+      "prompt": "macross",
+      "year": 1984,
+      "hires": true,
+      "designer": "haruhiko mikimoto"
+    },
+    {
+      "label": "Magical Twilight",
+      "prompt": "magical twilight",
+      "year": 1994,
+      "hires": false,
+      "designer": "junichi mihara"
+    },
+    {
+      "label": "Mahou no Rouge Lipstick",
+      "prompt": "mahou no rouge lipstick",
+      "year": 1985,
+      "hires": false,
+      "designer": "yoshitaka amano"
+    },
+    {
+      "label": "Maison Ikkoku: Final Chapter",
+      "prompt": "maison ikkoku",
+      "year": 1988,
+      "hires": true,
+      "designer": "yuuji moriyama"
+    },
+    {
+      "label": "Manie Manie: Neo Tokyo",
+      "prompt": "manie manie",
+      "year": 1987,
+      "hires": false,
+      "designer": "atsuko fukushima"
+    },
+    {
+      "label": "Megazone 23",
+      "prompt": "megazone 23",
+      "year": 1985,
+      "hires": true,
+      "designer": "haruhiko mikimoto"
+    },
+    {
+      "label": "Megazone 23 Part II",
+      "prompt": "megazone 23 part ii",
+      "year": 1986,
+      "hires": true,
+      "designer": "haruhiko mikimoto"
+    },
+    {
+      "label": "Metal Armor Dragonar",
+      "prompt": "metal armor dragonar",
+      "year": 1987,
+      "hires": false,
+      "designer": "kenichi oonuki"
+    },
+    {
+      "label": "Metal Skin Panic MADOX-01",
+      "prompt": "metal skin panic madox-01",
+      "year": 1987,
+      "hires": true,
+      "designer": "hideki tamura"
+    },
+    {
+      "label": "Milky Gal: Cats Ai",
+      "prompt": "milky gal",
+      "year": 1985,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Mobile Suit Gundam",
+      "prompt": "mobile suit gundam",
+      "year": 1979,
+      "hires": true,
+      "designer": "yoshikazu yasuhiko"
+    },
+    {
+      "label": "Mobile Suit Gundam ZZ",
+      "prompt": "mobile suit gundam zz",
+      "year": 1986,
+      "hires": true,
+      "designer": "hiroyuki kitazume"
+    },
+    {
+      "label": "Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "mobile suit gundam",
+      "year": 1988,
+      "hires": true,
+      "designer": "hiroyuki kitazume"
+    },
+    {
+      "label": "Mobile Suit Zeta Gundam",
+      "prompt": "mobile suit zeta gundam",
+      "year": 1985,
+      "hires": true,
+      "designer": "yoshikazu yasuhiko"
+    },
+    {
+      "label": "Natsu e no Tobira",
+      "prompt": "natsu e no tobira",
+      "year": 1981,
+      "hires": false,
+      "designer": "toshio hirata"
+    },
+    {
+      "label": "Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "nausicaä of the valley of the wind",
+      "year": 1984,
+      "hires": true,
+      "designer": "kazuo komatsubara"
+    },
+    {
+      "label": "Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "nausicaä of the valley of the wind",
+      "year": 1984,
+      "hires": true,
+      "designer": "kazuo komatsubara"
+    },
+    {
+      "label": "Neo Heroic Fantasia Arion",
+      "prompt": "neo heroic fantasia arion",
+      "year": 1986,
+      "hires": true,
+      "designer": "yoshikazu yasuhiko"
+    },
+    {
+      "label": "New Dominion Tank Police",
+      "prompt": "new dominion tank police",
+      "year": 1993,
+      "hires": false,
+      "designer": "noboru furuse"
+    },
+    {
+      "label": "Night on the Galactic Railroad",
+      "prompt": "night on the galactic railroad",
+      "year": 1985,
+      "hires": true,
+      "designer": "takao kodama"
+    },
+    {
+      "label": "Ogenki Clinic",
+      "prompt": "ogenki clinic",
+      "year": 1991,
+      "hires": false,
+      "designer": ""
+    },
+    {
+      "label": "Once Upon A Time",
+      "prompt": "once upon a time",
+      "year": 1986,
+      "hires": true,
+      "designer": "mutsumi inomata"
+    },
+    {
+      "label": "Outlanders",
+      "prompt": "outlanders",
+      "year": 1986,
+      "hires": false,
+      "designer": "hiroshi hamasaki"
+    },
+    {
+      "label": "Pink no Curtain",
+      "prompt": "pink no curtain",
+      "year": 1987,
+      "hires": false,
+      "designer": "minoru kibata"
+    },
+    {
+      "label": "Project A-ko",
+      "prompt": "project a-ko",
+      "year": 1986,
+      "hires": true,
+      "designer": "yuuji moriyama"
+    },
+    {
+      "label": "Queen Millennia Movie",
+      "prompt": "queen millennia movie",
+      "year": 1982,
+      "hires": true,
+      "designer": "leiji matsumoto"
+    },
+    {
+      "label": "Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "ranma ½",
+      "year": 1991,
+      "hires": true,
+      "designer": "atsuko nakajima"
+    },
+    {
+      "label": "Ranma ½: Nihao My Concubine",
+      "prompt": "ranma ½",
+      "year": 1992,
+      "hires": true,
+      "designer": "atsuko nakajima"
+    },
+    {
+      "label": "Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "ranma ½",
+      "year": 1994,
+      "hires": true,
+      "designer": "atsuko nakajima"
+    },
+    {
+      "label": "Ringing Bell",
+      "prompt": "ringing bell",
+      "year": 1978,
+      "hires": false,
+      "designer": "makoto wada"
+    },
+    {
+      "label": "Royal Space Force: The Wings of Honnêamise",
+      "prompt": "royal space force",
+      "year": 1987,
+      "hires": true,
+      "designer": "yoshiyuki sadamoto"
+    },
+    {
+      "label": "Sangokushi",
+      "prompt": "sangokushi",
+      "year": 1985,
+      "hires": true,
+      "designer": "hiroshi wagatsuma"
+    },
+    {
+      "label": "The Adventures of Tom Sawyer",
+      "prompt": "the adventures of tom sawyer",
+      "year": 1980,
+      "hires": true,
+      "designer": "yoshinobu nishioka"
+    },
+    {
+      "label": "The Dagger of Kamui",
+      "prompt": "the dagger of kamui",
+      "year": 1985,
+      "hires": true,
+      "designer": "moribi murano"
+    },
+    {
+      "label": "The Ideon: Be Invoked",
+      "prompt": "the ideon",
+      "year": 1982,
+      "hires": true,
+      "designer": "tomonori kogawa"
+    },
+    {
+      "label": "The Poem of Wind and Trees",
+      "prompt": "the poem of wind and trees",
+      "year": 1987,
+      "hires": false,
+      "designer": "keizo shimizu"
+    },
+    {
+      "label": "The Star of Cottonland",
+      "prompt": "the star of cottonland",
+      "year": 1984,
+      "hires": false,
+      "designer": "katsumi aoshima"
+    },
+    {
+      "label": "Thunder Prince",
+      "prompt": "thunder prince",
+      "year": 1982,
+      "hires": false,
+      "designer": "han heon-myeong"
+    },
+    {
+      "label": "Toki no Tabibito: Time Stranger",
+      "prompt": "toki no tabibito",
+      "year": 1986,
+      "hires": true,
+      "designer": "moto hagio"
+    },
+    {
+      "label": "Toward the Terra",
+      "prompt": "toward the terra",
+      "year": 1980,
+      "hires": true,
+      "designer": "masami suda"
+    },
+    {
+      "label": "Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "urusei yatsura movie 2",
+      "year": 1984,
+      "hires": true,
+      "designer": "kazuo yamazaki"
+    },
+    {
+      "label": "Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "urusei yatsura movie 3",
+      "year": 1985,
+      "hires": true,
+      "designer": "akemi takada"
+    },
+    {
+      "label": "Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "urusei yatsura movie 4",
+      "year": 1986,
+      "hires": true,
+      "designer": "akemi takada"
+    },
+    {
+      "label": "Vampire Hunter D",
+      "prompt": "vampire hunter d",
+      "year": 1985,
+      "hires": true,
+      "designer": "noriyasu yamauchi"
+    },
+    {
+      "label": "Voltes V",
+      "prompt": "voltes v",
+      "year": 1977,
+      "hires": true,
+      "designer": "yuki hijiri"
+    },
+    {
+      "label": "Wicked City",
+      "prompt": "wicked city",
+      "year": 1987,
+      "hires": true,
+      "designer": "yoshiaki kawajiri"
+    }
+  ],
+  "characters": [
+    {
+      "label": "1st Lt. Kilgore — Metal Skin Panic MADOX-01",
+      "prompt": "1st lt. kilgore",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "A. J. Sebastian — Appleseed (BD)",
+      "prompt": "a. j. sebastian",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "A. J. Sebastian — Appleseed (DVD)",
+      "prompt": "a. j. sebastian",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Adenaur Paraya — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "adenaur paraya",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Admiral — Megazone 23 Part II",
+      "prompt": "admiral",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Adolf — Captain Harlock Space Pirate",
+      "prompt": "adolf",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Agahari — Landlock",
+      "prompt": "agahari",
+      "series": "Landlock"
+    },
+    {
+      "label": "Agito Makishima — Guyver: Out of Control",
+      "prompt": "agito makishima",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Ahnas — Once Upon A Time",
+      "prompt": "ahnas",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Ai Kisugi — Cat's Eye",
+      "prompt": "ai kisugi",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Ai — Milky Gal: Cats Ai",
+      "prompt": "ai",
+      "series": "Milky Gal: Cats Ai"
+    },
+    {
+      "label": "Airport Demon 1 — Wicked City",
+      "prompt": "airport demon 1",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Airport Demon 2 — Wicked City",
+      "prompt": "airport demon 2",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Ajis Aziba — Mobile Suit Zeta Gundam",
+      "prompt": "ajis aziba",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Akahana — Mobile Suit Gundam",
+      "prompt": "akahana",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Akakage — Kamen no Ninja Akakage",
+      "prompt": "akakage",
+      "series": "Kamen no Ninja Akakage"
+    },
+    {
+      "label": "Akane Tendou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "akane tendou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Akane Tendou — Ranma ½: Nihao My Concubine",
+      "prompt": "akane tendou",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Akane Tendou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "akane tendou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Akemi Itou — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "akemi itou",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Akemi Roppongi — Maison Ikkoku: Final Chapter",
+      "prompt": "akemi roppongi",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Aki Manabu — Armored Fleet Dairugger XV",
+      "prompt": "aki manabu",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Aki — Captain Harlock Space Pirate",
+      "prompt": "aki",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Akias — Captain Harlock Space Pirate",
+      "prompt": "akias",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Akira Yamamoto — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "akira yamamoto",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Akitsu Keibu — Guyver: Out of Control",
+      "prompt": "akitsu keibu",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Alan — Dirty Pair (OVA)",
+      "prompt": "alan",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Albert Desler — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "albert desler",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Albert Heinrich — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "albert heinrich",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Alc Ad Solte — Dominion Tank Police",
+      "prompt": "alc ad solte",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Alc Ad Solte — New Dominion Tank Police",
+      "prompt": "alc ad solte",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Alellgias — Captain Harlock Space Pirate",
+      "prompt": "alellgias",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Alfin — Crusher Joe: The Movie",
+      "prompt": "alfin",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Alfred — Toward the Terra",
+      "prompt": "alfred",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Ali Jaheeve Hassan — Gundress",
+      "prompt": "ali jaheeve hassan",
+      "series": "Gundress"
+    },
+    {
+      "label": "Alibaba — Dirty Pair (OVA)",
+      "prompt": "alibaba",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Alice Mia — Hyper Combat Unit Dangaioh",
+      "prompt": "alice mia",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Alice — Dirty Pair (OVA)",
+      "prompt": "alice",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Alisa Takakura — Gundress",
+      "prompt": "alisa takakura",
+      "series": "Gundress"
+    },
+    {
+      "label": "Alphonse — Balthus: Tia's Radiance",
+      "prompt": "alphonse",
+      "series": "Balthus: Tia's Radiance"
+    },
+    {
+      "label": "Aman — Captain Harlock Space Pirate",
+      "prompt": "aman",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Amanojaku — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "amanojaku",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Ambassador — New Dominion Tank Police",
+      "prompt": "ambassador",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Ami Nonomura — Cream Lemon Series",
+      "prompt": "ami nonomura",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Amuro Ray — Mobile Suit Gundam",
+      "prompt": "amuro ray",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Amuro Ray — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "amuro ray",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Amuro Ray — Mobile Suit Zeta Gundam",
+      "prompt": "amuro ray",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Analyzer — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "analyzer",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Andrew Francis Gooley — Dirty Pair (OVA)",
+      "prompt": "andrew francis gooley",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Andrew Francis Gooley — Dirty Pair: Project Eden",
+      "prompt": "andrew francis gooley",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "AnnaPuma — Dominion Tank Police",
+      "prompt": "annapuma",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "AnnaPuma — New Dominion Tank Police",
+      "prompt": "annapuma",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Anne Shirley — Anne of Green Gables",
+      "prompt": "anne shirley",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Ansa — Landlock",
+      "prompt": "ansa",
+      "series": "Landlock"
+    },
+    {
+      "label": "Antares — Galaxy Express 999 (Movie)",
+      "prompt": "antares",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Aokage — Kamen no Ninja Akakage",
+      "prompt": "aokage",
+      "series": "Kamen no Ninja Akakage"
+    },
+    {
+      "label": "Apaato no Yanushi — The Star of Cottonland",
+      "prompt": "apaato no yanushi",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Apolly Bay — Mobile Suit Zeta Gundam",
+      "prompt": "apolly bay",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Arihata — Armored Fleet Dairugger XV",
+      "prompt": "arihata",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Arion Rosemariné — The Poem of Wind and Trees",
+      "prompt": "arion rosemariné",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Arion — Neo Heroic Fantasia Arion",
+      "prompt": "arion",
+      "series": "Neo Heroic Fantasia Arion"
+    },
+    {
+      "label": "Arius Moma — Mobile Suit Gundam ZZ",
+      "prompt": "arius moma",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Arlia — Birth",
+      "prompt": "arlia",
+      "series": "Birth"
+    },
+    {
+      "label": "Arsène Lupin III — Lupin the 3rd Part 2",
+      "prompt": "arsène lupin iii",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Arthur Shosa — Black Magic M-66",
+      "prompt": "arthur shosa",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Asa — Project A-ko",
+      "prompt": "asa",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Asbel — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "asbel",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Asbel — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "asbel",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Astonaige Medoz — Mobile Suit Gundam ZZ",
+      "prompt": "astonaige medoz",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Astonaige Medoz — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "astonaige medoz",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Astonaige Medoz — Mobile Suit Zeta Gundam",
+      "prompt": "astonaige medoz",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Asuka Mizunokoji — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "asuka mizunokoji",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Asuna Kujou — Maison Ikkoku: Final Chapter",
+      "prompt": "asuna kujou",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Ataru Moroboshi — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "ataru moroboshi",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Ataru Moroboshi — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "ataru moroboshi",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Ataru Moroboshi — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "ataru moroboshi",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Ataru no Chichi — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "ataru no chichi",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Ataru no Chichi — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "ataru no chichi",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Ataru no Chichi — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "ataru no chichi",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Athena Areios — Appleseed (BD)",
+      "prompt": "athena areios",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Athena Areios — Appleseed (DVD)",
+      "prompt": "athena areios",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "August Gidan — Mobile Suit Gundam ZZ",
+      "prompt": "august gidan",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Auguste Beau — The Poem of Wind and Trees",
+      "prompt": "auguste beau",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Aunt Polly — The Adventures of Tom Sawyer",
+      "prompt": "aunt polly",
+      "series": "The Adventures of Tom Sawyer"
+    },
+    {
+      "label": "Ayumi Azuchi — Project A-ko",
+      "prompt": "ayumi azuchi",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Azusa Shiratori — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "azusa shiratori",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "B.D. — Megazone 23",
+      "prompt": "b.d.",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "B.D. — Megazone 23 Part II",
+      "prompt": "b.d.",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Baba — Battle Royal High School",
+      "prompt": "baba",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Bao Luzen — Birth",
+      "prompt": "bao luzen",
+      "series": "Birth"
+    },
+    {
+      "label": "Baros Karateya — Armored Fleet Dairugger XV",
+      "prompt": "baros karateya",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Bask Om — Mobile Suit Zeta Gundam",
+      "prompt": "bask om",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Battia — Outlanders",
+      "prompt": "battia",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Becky Thatcher — The Adventures of Tom Sawyer",
+      "prompt": "becky thatcher",
+      "series": "The Adventures of Tom Sawyer"
+    },
+    {
+      "label": "Beecha Oleg — Mobile Suit Gundam ZZ",
+      "prompt": "beecha oleg",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Beltorchika Irma — Mobile Suit Zeta Gundam",
+      "prompt": "beltorchika irma",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Ben Rooney — Metal Armor Dragonar",
+      "prompt": "ben rooney",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Benten — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "benten",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Bento Malus — The Ideon: Be Invoked",
+      "prompt": "bento malus",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Bergan — Voltes V",
+      "prompt": "bergan",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Bes Jordan — The Ideon: Be Invoked",
+      "prompt": "bes jordan",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Big Murphy — Crusher Joe: The Movie",
+      "prompt": "big murphy",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Biko Daitokuji — Project A-ko",
+      "prompt": "biko daitokuji",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Bishamonten — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "bishamonten",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Black Mantis — Thunder Prince",
+      "prompt": "black mantis",
+      "series": "Thunder Prince"
+    },
+    {
+      "label": "Blewett Fujin — Anne of Green Gables",
+      "prompt": "blewett fujin",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Blex Forer — Mobile Suit Zeta Gundam",
+      "prompt": "blex forer",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Blue Thunder — Thunder Prince",
+      "prompt": "blue thunder",
+      "series": "Thunder Prince"
+    },
+    {
+      "label": "Bob Stone — Manie Manie: Neo Tokyo",
+      "prompt": "bob stone",
+      "series": "Manie Manie: Neo Tokyo"
+    },
+    {
+      "label": "Bork — Landlock",
+      "prompt": "bork",
+      "series": "Landlock"
+    },
+    {
+      "label": "Boshiya — Dirty Pair (OVA)",
+      "prompt": "boshiya",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Briareos Hecatonchires — Appleseed (BD)",
+      "prompt": "briareos hecatonchires",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Briareos Hecatonchires — Appleseed (DVD)",
+      "prompt": "briareos hecatonchires",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Bright Noa — Mobile Suit Gundam",
+      "prompt": "bright noa",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Bright Noa — Mobile Suit Gundam ZZ",
+      "prompt": "bright noa",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Bright Noa — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "bright noa",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Bright Noa — Mobile Suit Zeta Gundam",
+      "prompt": "bright noa",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Bruno J. Global — Macross: Do You Remember Love?",
+      "prompt": "bruno j. global",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Bruno — Dirty Pair: Project Eden",
+      "prompt": "bruno",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Buaku — Dominion Tank Police",
+      "prompt": "buaku",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Buchi-Neko Suzuki — The Star of Cottonland",
+      "prompt": "buchi-neko suzuki",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Bunny — Cream Lemon Series",
+      "prompt": "bunny",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Burst — Hyper Combat Unit Dangaioh",
+      "prompt": "burst",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Byoin-chou — Wicked City",
+      "prompt": "byoin-chou",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Byoudou no Teshita — Battle Royal High School",
+      "prompt": "byoudou no teshita",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Byoudou — Battle Royal High School",
+      "prompt": "byoudou",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Cail — Once Upon A Time",
+      "prompt": "cail",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Cameron Bloom — Mobile Suit Gundam",
+      "prompt": "cameron bloom",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Cameron Bloom — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "cameron bloom",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Campanella no Chichi — Night on the Galactic Railroad",
+      "prompt": "campanella no chichi",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Campanella — Night on the Galactic Railroad",
+      "prompt": "campanella",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Captain Antonov — Armored Fleet Dairugger XV",
+      "prompt": "captain antonov",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Captain Barataria — Armored Fleet Dairugger XV",
+      "prompt": "captain barataria",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Captain Drake — Armored Fleet Dairugger XV",
+      "prompt": "captain drake",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Captain Emma — Armored Fleet Dairugger XV",
+      "prompt": "captain emma",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Captain Harlock — Captain Harlock Space Pirate",
+      "prompt": "captain harlock",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Captain Harlock — Galaxy Express 999 (Movie)",
+      "prompt": "captain harlock",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Captain Napolipolita — Project A-ko",
+      "prompt": "captain napolipolita",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Captain Yamanaka — Captain Harlock Space Pirate",
+      "prompt": "captain yamanaka",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Carson D. Carson — Dirty Pair: Project Eden",
+      "prompt": "carson d. carson",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Cassandra — Captain Harlock Space Pirate",
+      "prompt": "cassandra",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Cateau — Angel",
+      "prompt": "cateau",
+      "series": "Angel"
+    },
+    {
+      "label": "Chachamaru no Master — Maison Ikkoku: Final Chapter",
+      "prompt": "chachamaru no master",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Challia Bull — Mobile Suit Gundam",
+      "prompt": "challia bull",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Chan Agi — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "chan agi",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Chang Changku — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "chang changku",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Char Aznable — Mobile Suit Gundam",
+      "prompt": "char aznable",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Char Aznable — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "char aznable",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Char Aznable — Mobile Suit Zeta Gundam",
+      "prompt": "char aznable",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Chara Soon — Mobile Suit Gundam ZZ",
+      "prompt": "chara soon",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Charles — Castle in the Sky",
+      "prompt": "charles",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Charlie Sloane — Anne of Green Gables",
+      "prompt": "charlie sloane",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Charon Mautholos — Appleseed (BD)",
+      "prompt": "charon mautholos",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Charon Mautholos — Appleseed (DVD)",
+      "prompt": "charon mautholos",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Cheimin Noa — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "cheimin noa",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Cheimin Noa — Mobile Suit Zeta Gundam",
+      "prompt": "cheimin noa",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Chibi — Demon City Shinjuku",
+      "prompt": "chibi",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Chibi-Neko Suwano — The Star of Cottonland",
+      "prompt": "chibi-neko suwano",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Chief Engineer Maji — Captain Harlock Space Pirate",
+      "prompt": "chief engineer maji",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Chigusa-ji — Maison Ikkoku: Final Chapter",
+      "prompt": "chigusa-ji",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Chiomapp — The Dagger of Kamui",
+      "prompt": "chiomapp",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Chipple — Magical Twilight",
+      "prompt": "chipple",
+      "series": "Magical Twilight"
+    },
+    {
+      "label": "Chirin — Ringing Bell",
+      "prompt": "chirin",
+      "series": "Ringing Bell"
+    },
+    {
+      "label": "Chutimon Somsanjai — Metal Skin Panic MADOX-01",
+      "prompt": "chutimon somsanjai",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "Chuusa — Dirty Pair (OVA)",
+      "prompt": "chuusa",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Cindy — Megazone 23 Part II",
+      "prompt": "cindy",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Claire — Galaxy Express 999 (Movie)",
+      "prompt": "claire",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Claire — Galaxy Express 999: Claire of the Glass",
+      "prompt": "claire",
+      "series": "Galaxy Express 999: Claire of the Glass"
+    },
+    {
+      "label": "Claude — Natsu e no Tobira",
+      "prompt": "claude",
+      "series": "Natsu e no Tobira"
+    },
+    {
+      "label": "Claudia LaSalle — Macross: Do You Remember Love?",
+      "prompt": "claudia lasalle",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Cleo — Captain Harlock Space Pirate",
+      "prompt": "cleo",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Coco — Megazone 23",
+      "prompt": "coco",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Cologne — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "cologne",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Cologne — Ranma ½: Nihao My Concubine",
+      "prompt": "cologne",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Colonel Kowalski — Crusher Joe: The Movie",
+      "prompt": "colonel kowalski",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Commander Garro — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "commander garro",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Commander Luciano — Armored Fleet Dairugger XV",
+      "prompt": "commander luciano",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Cony — Dirty Pair: Affair of Nolandia",
+      "prompt": "cony",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Cosmo Yuuki — The Ideon: Be Invoked",
+      "prompt": "cosmo yuuki",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Crowley Hamon — Mobile Suit Gundam",
+      "prompt": "crowley hamon",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Cucuruz Doan — Mobile Suit Gundam",
+      "prompt": "cucuruz doan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "D no Hidarite — Vampire Hunter D",
+      "prompt": "d no hidarite",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "D — Project A-ko",
+      "prompt": "d",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "D — Vampire Hunter D",
+      "prompt": "d",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Dai-ichi Taichou — Dirty Pair (OVA)",
+      "prompt": "dai-ichi taichou",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Daijirou Gou — Voltes V",
+      "prompt": "daijirou gou",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Daisuke Jigen — Lupin the 3rd Part 2",
+      "prompt": "daisuke jigen",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Daisuke Shima — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "daisuke shima",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Dan Lang — Vampire Hunter D",
+      "prompt": "dan lang",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Dan — Crusher Joe: The Movie",
+      "prompt": "dan",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Darryl — Landlock",
+      "prompt": "darryl",
+      "series": "Landlock"
+    },
+    {
+      "label": "Deck Afta — The Ideon: Be Invoked",
+      "prompt": "deck afta",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Degwin Sodo Zabi — Mobile Suit Gundam",
+      "prompt": "degwin sodo zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Denim — Mobile Suit Gundam",
+      "prompt": "denim",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Deunan Knute — Appleseed (BD)",
+      "prompt": "deunan knute",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Deunan Knute — Appleseed (DVD)",
+      "prompt": "deunan knute",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Dewa — Armored Fleet Dairugger XV",
+      "prompt": "dewa",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Diana Barry — Anne of Green Gables",
+      "prompt": "diana barry",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Diane Lance — Metal Armor Dragonar",
+      "prompt": "diane lance",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Dick Asimov — Armored Fleet Dairugger XV",
+      "prompt": "dick asimov",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Dick Berry — Lily C.A.T.",
+      "prompt": "dick berry",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Dira — Hyper Combat Unit Dangaioh",
+      "prompt": "dira",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Do Oni — Demon City Shinjuku",
+      "prompt": "do oni",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Doba Ajiba — The Ideon: Be Invoked",
+      "prompt": "doba ajiba",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Doctor Ban — Galaxy Express 999 (Movie)",
+      "prompt": "doctor ban",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Doctor Fara — Queen Millennia Movie",
+      "prompt": "doctor fara",
+      "series": "Queen Millennia Movie"
+    },
+    {
+      "label": "Doctor Search — Armored Fleet Dairugger XV",
+      "prompt": "doctor search",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Dola — Castle in the Sky",
+      "prompt": "dola",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Domdon — Hyper Combat Unit Dangaioh",
+      "prompt": "domdon",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Dongo — Crusher Joe: The Movie",
+      "prompt": "dongo",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Doris Lang — Vampire Hunter D",
+      "prompt": "doris lang",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Dozle Zabi — Mobile Suit Gundam",
+      "prompt": "dozle zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Dr. Cosmo — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "dr. cosmo",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Dr. Daiba — Captain Harlock Space Pirate",
+      "prompt": "dr. daiba",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Dr. Kishida — Dirty Pair: Affair of Nolandia",
+      "prompt": "dr. kishida",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Dr. Kubelstein — Dirty Pair (OVA)",
+      "prompt": "dr. kubelstein",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Dr. Matthew — Black Magic M-66",
+      "prompt": "dr. matthew",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Dr. Sam Ferringo — Vampire Hunter D",
+      "prompt": "dr. sam ferringo",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Dr. Shahah — Dominion Tank Police",
+      "prompt": "dr. shahah",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Dr. Slade — Black Magic M-66",
+      "prompt": "dr. slade",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Dr. Tuaro Ogenki — Ogenki Clinic",
+      "prompt": "dr. tuaro ogenki",
+      "series": "Ogenki Clinic"
+    },
+    {
+      "label": "Dr. Zero — Captain Harlock Space Pirate",
+      "prompt": "dr. zero",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Drasnic Senchou — The Dagger of Kamui",
+      "prompt": "drasnic senchou",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Dren — Mobile Suit Gundam",
+      "prompt": "dren",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Druid — Once Upon A Time",
+      "prompt": "druid",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Duffy Oyakata — Castle in the Sky",
+      "prompt": "duffy oyakata",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Duke Zaki — Voltes V",
+      "prompt": "duke zaki",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Dump — Megazone 23 Part II",
+      "prompt": "dump",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Dülar Delcassé — Lily C.A.T.",
+      "prompt": "dülar delcassé",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Ebiten — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "ebiten",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Eigen Yumekanou — Megazone 23",
+      "prompt": "eigen yumekanou",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Eigen Yumekanou — Megazone 23 Part II",
+      "prompt": "eigen yumekanou",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Eiko Magami — Project A-ko",
+      "prompt": "eiko magami",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Ella — Dirty Pair (OVA)",
+      "prompt": "ella",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Elle Vianno — Mobile Suit Gundam ZZ",
+      "prompt": "elle vianno",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Ellie Kusumoto — Metal Skin Panic MADOX-01",
+      "prompt": "ellie kusumoto",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "Elpeo Ple — Mobile Suit Gundam ZZ",
+      "prompt": "elpeo ple",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Elran — Mobile Suit Gundam",
+      "prompt": "elran",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Elza — Captain Harlock Space Pirate",
+      "prompt": "elza",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Emary Ounce — Mobile Suit Gundam ZZ",
+      "prompt": "emary ounce",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Emeraldas — Captain Harlock Space Pirate",
+      "prompt": "emeraldas",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Emeraldas — Galaxy Express 999 (Movie)",
+      "prompt": "emeraldas",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Emeraldas — Galaxy Express 999: Eternal Traveler Emeraldas",
+      "prompt": "emeraldas",
+      "series": "Galaxy Express 999: Eternal Traveler Emeraldas"
+    },
+    {
+      "label": "Emma Sheen — Mobile Suit Zeta Gundam",
+      "prompt": "emma sheen",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Emperor Corsair — Armored Fleet Dairugger XV",
+      "prompt": "emperor corsair",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Emperor Zoa — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "emperor zoa",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Emperor Zu Zambajil — Voltes V",
+      "prompt": "emperor zu zambajil",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Emperor — Outlanders",
+      "prompt": "emperor",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Enshutsuka — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "enshutsuka",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Eon — Legend of Lyon Flare",
+      "prompt": "eon",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Eschonbach — Mobile Suit Gundam",
+      "prompt": "eschonbach",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Eud — Balthus: Tia's Radiance",
+      "prompt": "eud",
+      "series": "Balthus: Tia's Radiance"
+    },
+    {
+      "label": "Eve Tokimatsuri — Megazone 23",
+      "prompt": "eve tokimatsuri",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Eve Tokimatsuri — Megazone 23 Part II",
+      "prompt": "eve tokimatsuri",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Exsedol Folmo — Macross: Do You Remember Love?",
+      "prompt": "exsedol folmo",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Fa Yuiry — Mobile Suit Gundam ZZ",
+      "prompt": "fa yuiry",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Fa Yuiry — Mobile Suit Zeta Gundam",
+      "prompt": "fa yuiry",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Female lead — Aoi Taiken",
+      "prompt": "female lead",
+      "series": "Aoi Taiken"
+    },
+    {
+      "label": "Ferris — Black Magic M-66",
+      "prompt": "ferris",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Flair — Legend of Lyon Flare",
+      "prompt": "flair",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Flanagan Boone — Mobile Suit Gundam",
+      "prompt": "flanagan boone",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Flanagan — Mobile Suit Gundam",
+      "prompt": "flanagan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Flare — Legend of Lyon Flare",
+      "prompt": "flare",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Flash — Hyper Combat Unit Dangaioh",
+      "prompt": "flash",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Flora Jane Spencer — Anne of Green Gables",
+      "prompt": "flora jane spencer",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Four Murasame — Mobile Suit Zeta Gundam",
+      "prompt": "four murasame",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Franklin Bidan — Mobile Suit Zeta Gundam",
+      "prompt": "franklin bidan",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Françoise Arnoul — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "françoise arnoul",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Frau Bow — Mobile Suit Gundam",
+      "prompt": "frau bow",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Frau Bow — Mobile Suit Zeta Gundam",
+      "prompt": "frau bow",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Fuad Malaca — The Ideon: Be Invoked",
+      "prompt": "fuad malaca",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Fujiko Mine — Lupin the 3rd Part 2",
+      "prompt": "fujiko mine",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Fumiko Suwano — The Star of Cottonland",
+      "prompt": "fumiko suwano",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Gaia — Mobile Suit Gundam",
+      "prompt": "gaia",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Garam — Megazone 23 Part II",
+      "prompt": "garam",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Garimoth Senchou — Hyper Combat Unit Dangaioh",
+      "prompt": "garimoth senchou",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Garma Zabi — Mobile Suit Gundam",
+      "prompt": "garma zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Gates Capa — Mobile Suit Zeta Gundam",
+      "prompt": "gates capa",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Gene — Mobile Suit Gundam",
+      "prompt": "gene",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "General Dange — Voltes V",
+      "prompt": "general dange",
+      "series": "Voltes V"
+    },
+    {
+      "label": "General Doir — Voltes V",
+      "prompt": "general doir",
+      "series": "Voltes V"
+    },
+    {
+      "label": "General Gururu — Voltes V",
+      "prompt": "general gururu",
+      "series": "Voltes V"
+    },
+    {
+      "label": "General Kazama — Gundress",
+      "prompt": "general kazama",
+      "series": "Gundress"
+    },
+    {
+      "label": "General Oka — Voltes V",
+      "prompt": "general oka",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Genichirou Izayoi — Demon City Shinjuku",
+      "prompt": "genichirou izayoi",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Genjuro Fujibayashi — The Dagger of Kamui",
+      "prompt": "genjuro fujibayashi",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Genma Saotome — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "genma saotome",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Genma Saotome — Ranma ½: Nihao My Concubine",
+      "prompt": "genma saotome",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Genma Saotome — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "genma saotome",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Genzo Makishima — Guyver: Out of Control",
+      "prompt": "genzo makishima",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Geobaldi — Outlanders",
+      "prompt": "geobaldi",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Geronimo Jr. — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "geronimo jr.",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Gertie Pye — Anne of Green Gables",
+      "prompt": "gertie pye",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Gihren Zabi — Mobile Suit Gundam",
+      "prompt": "gihren zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Gije Zaral — The Ideon: Be Invoked",
+      "prompt": "gije zaral",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Gikuri — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "gikuri",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Gikuri — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "gikuri",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Gil Berg — Hyper Combat Unit Dangaioh",
+      "prompt": "gil berg",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Gilbert Blythe — Anne of Green Gables",
+      "prompt": "gilbert blythe",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Gilbert Cocteau — The Poem of Wind and Trees",
+      "prompt": "gilbert cocteau",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Gindoro Jinmu — The Ideon: Be Invoked",
+      "prompt": "gindoro jinmu",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Ginevia — Once Upon A Time",
+      "prompt": "ginevia",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Ginji Iwagami — Crystal Triangle",
+      "prompt": "ginji iwagami",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Ginsei Rei — Vampire Hunter D",
+      "prompt": "ginsei rei",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Giovanni no Haha — Night on the Galactic Railroad",
+      "prompt": "giovanni no haha",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Giovanni — Night on the Galactic Railroad",
+      "prompt": "giovanni",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Giuseppe Mayart — Wicked City",
+      "prompt": "giuseppe mayart",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Glemy Toto — Mobile Suit Gundam ZZ",
+      "prompt": "glemy toto",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Glode — Legend of Lyon Flare",
+      "prompt": "glode",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Goemon Ishikawa XIII — Lupin the 3rd Part 2",
+      "prompt": "goemon ishikawa xiii",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Goemon — Aim for the Ace!: The Movie",
+      "prompt": "goemon",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Gokarou — Dominion Tank Police",
+      "prompt": "gokarou",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Gol — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "gol",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Gol — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "gol",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Golg Boddole Zer — Macross: Do You Remember Love?",
+      "prompt": "golg boddole zer",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Gomez — Armored Fleet Dairugger XV",
+      "prompt": "gomez",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Gopp — Mobile Suit Gundam",
+      "prompt": "gopp",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Gott Walt Coup — Lily C.A.T.",
+      "prompt": "gott walt coup",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Gottn Goh — Mobile Suit Gundam ZZ",
+      "prompt": "gottn goh",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Gouman — Gundress",
+      "prompt": "gouman",
+      "series": "Gundress"
+    },
+    {
+      "label": "Gozo Otowara — Captain Harlock Space Pirate",
+      "prompt": "gozo otowara",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Gramont — Armored Fleet Dairugger XV",
+      "prompt": "gramont",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Grand Mother — Toward the Terra",
+      "prompt": "grand mother",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Great Britain — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "great britain",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Greco Roman — Vampire Hunter D",
+      "prompt": "greco roman",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Grigori Effimovich — Crystal Triangle",
+      "prompt": "grigori effimovich",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Guan Yu — Sangokushi",
+      "prompt": "guan yu",
+      "series": "Sangokushi"
+    },
+    {
+      "label": "Guts — Megazone 23 Part II",
+      "prompt": "guts",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Gyunei Guss — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "gyunei guss",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Gyuunyuuya — Night on the Galactic Railroad",
+      "prompt": "gyuunyuuya",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Hagashinada — New Dominion Tank Police",
+      "prompt": "hagashinada",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Haha — Guyver: Out of Control",
+      "prompt": "haha",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Hahaoya — Ringing Bell",
+      "prompt": "hahaoya",
+      "series": "Ringing Bell"
+    },
+    {
+      "label": "Hajime Amamori — Queen Millennia Movie",
+      "prompt": "hajime amamori",
+      "series": "Queen Millennia Movie"
+    },
+    {
+      "label": "Hajime Saitou — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "hajime saitou",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Hakushaku — Vampire Hunter D",
+      "prompt": "hakushaku",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Haloli — Once Upon A Time",
+      "prompt": "haloli",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Haman Karn — Mobile Suit Gundam ZZ",
+      "prompt": "haman karn",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Haman Karn — Mobile Suit Zeta Gundam",
+      "prompt": "haman karn",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Hanae Ichinose — Maison Ikkoku: Final Chapter",
+      "prompt": "hanae ichinose",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Happousai — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "happousai",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Happousai — Ranma ½: Nihao My Concubine",
+      "prompt": "happousai",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Harley — Toward the Terra",
+      "prompt": "harley",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Haro — Mobile Suit Gundam",
+      "prompt": "haro",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Haro — Mobile Suit Gundam ZZ",
+      "prompt": "haro",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Haro — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "haro",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Haro — Mobile Suit Zeta Gundam",
+      "prompt": "haro",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Haruka Kaga — Armored Fleet Dairugger XV",
+      "prompt": "haruka kaga",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Harulu Ajiba — The Ideon: Be Invoked",
+      "prompt": "harulu ajiba",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Haruo Onose — Metal Skin Panic MADOX-01",
+      "prompt": "haruo onose",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "Hatari Nabeul — The Ideon: Be Invoked",
+      "prompt": "hatari nabeul",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Hathaway Noa — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "hathaway noa",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Hathaway Noa — Mobile Suit Zeta Gundam",
+      "prompt": "hathaway noa",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Hayao Kakizaki — Macross: Do You Remember Love?",
+      "prompt": "hayao kakizaki",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Hayato Kobayashi — Mobile Suit Gundam",
+      "prompt": "hayato kobayashi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Hayato Kobayashi — Mobile Suit Gundam ZZ",
+      "prompt": "hayato kobayashi",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Hayato Kobayashi — Mobile Suit Zeta Gundam",
+      "prompt": "hayato kobayashi",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Heijirou Zenigata — Guyver: Out of Control",
+      "prompt": "heijirou zenigata",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Heikuro Toudou — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "heikuro toudou",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Heizou Hirano — Toki no Tabibito: Time Stranger",
+      "prompt": "heizou hirano",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Henken Bekkener — Mobile Suit Zeta Gundam",
+      "prompt": "henken bekkener",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Henri — Castle in the Sky",
+      "prompt": "henri",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Hikaru Hiyama — Kimagure Orange Road TV Pilot",
+      "prompt": "hikaru hiyama",
+      "series": "Kimagure Orange Road TV Pilot"
+    },
+    {
+      "label": "Hikaru Hiyama — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "hikaru hiyama",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Hikaru Ichijou — Macross: Do You Remember Love?",
+      "prompt": "hikaru ichijou",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Hikaru no Haha — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "hikaru no haha",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Hikozaemon Tokugawa — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "hikozaemon tokugawa",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Hilda Bidan — Mobile Suit Zeta Gundam",
+      "prompt": "hilda bidan",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Hiromi Oka — Aim for the Ace!: The Movie",
+      "prompt": "hiromi oka",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Hiroshi Nonomura — Cream Lemon Series",
+      "prompt": "hiroshi nonomura",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Histerias — Captain Harlock Space Pirate",
+      "prompt": "histerias",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Hitomi Kisugi — Cat's Eye",
+      "prompt": "hitomi kisugi",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Hitomi — Appleseed (BD)",
+      "prompt": "hitomi",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Hitomi — Appleseed (DVD)",
+      "prompt": "hitomi",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Hiyoshi Gou — Voltes V",
+      "prompt": "hiyoshi gou",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Ho-oh — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "ho-oh",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Hokubei — Toki no Tabibito: Time Stranger",
+      "prompt": "hokubei",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Horikoshi — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "horikoshi",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Horst Harness — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "horst harness",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Hotel no Shujin — Wicked City",
+      "prompt": "hotel no shujin",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Huckleberry Finn — The Adventures of Tom Sawyer",
+      "prompt": "huckleberry finn",
+      "series": "The Adventures of Tom Sawyer"
+    },
+    {
+      "label": "Ibuki Yagami — Maison Ikkoku: Final Chapter",
+      "prompt": "ibuki yagami",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Icelina Eschonbach — Mobile Suit Gundam",
+      "prompt": "icelina eschonbach",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Ichinose-shi — Maison Ikkoku: Final Chapter",
+      "prompt": "ichinose-shi",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Iga no Touryou — The Dagger of Kamui",
+      "prompt": "iga no touryou",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Iino Abbav — Mobile Suit Gundam ZZ",
+      "prompt": "iino abbav",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Iioka — Maison Ikkoku: Final Chapter",
+      "prompt": "iioka",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Ikuko Otonashi — Maison Ikkoku: Final Chapter",
+      "prompt": "ikuko otonashi",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Illia Pazom — Mobile Suit Gundam ZZ",
+      "prompt": "illia pazom",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Ine — Project A-ko",
+      "prompt": "ine",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Inspector Endo — Gundress",
+      "prompt": "inspector endo",
+      "series": "Gundress"
+    },
+    {
+      "label": "Ippei Mine — Voltes V",
+      "prompt": "ippei mine",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Irene — Magical Twilight",
+      "prompt": "irene",
+      "series": "Magical Twilight"
+    },
+    {
+      "label": "Isaac Gilmore — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "isaac gilmore",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Isao Murakami — Crystal Triangle",
+      "prompt": "isao murakami",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Ishiwatari Choukan — Guyver: Out of Control",
+      "prompt": "ishiwatari choukan",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Ivan Whisky — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "ivan whisky",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Izuu — Once Upon A Time",
+      "prompt": "izuu",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Jack Sydow — Natsu e no Tobira",
+      "prompt": "jack sydow",
+      "series": "Natsu e no Tobira"
+    },
+    {
+      "label": "Jack Varo — California Crisis: Gun Salvo",
+      "prompt": "jack varo",
+      "series": "California Crisis: Gun Salvo"
+    },
+    {
+      "label": "Jamaican Daninghan — Mobile Suit Zeta Gundam",
+      "prompt": "jamaican daninghan",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Jamitov Hymen — Mobile Suit Zeta Gundam",
+      "prompt": "jamitov hymen",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Jane Andrews — Anne of Green Gables",
+      "prompt": "jane andrews",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Jane — Dragon Knight",
+      "prompt": "jane",
+      "series": "Dragon Knight"
+    },
+    {
+      "label": "Jangal Rui — Voltes V",
+      "prompt": "jangal rui",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Jayce — Megazone 23 Part II",
+      "prompt": "jayce",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Jean Luc Skinner — Gundress",
+      "prompt": "jean luc skinner",
+      "series": "Gundress"
+    },
+    {
+      "label": "Jeff — Dirty Pair (OVA)",
+      "prompt": "jeff",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Jerid Messa — Mobile Suit Zeta Gundam",
+      "prompt": "jerid messa",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Jerry Boot — Anne of Green Gables",
+      "prompt": "jerry boot",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Jet Link — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "jet link",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Jihl — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "jihl",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Jihl — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "jihl",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Jill — Once Upon A Time",
+      "prompt": "jill",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Jimmy — Lily C.A.T.",
+      "prompt": "jimmy",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Jin Munakata — Aim for the Ace!: The Movie",
+      "prompt": "jin munakata",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Jin Sedoudo — Toki no Tabibito: Time Stranger",
+      "prompt": "jin sedoudo",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Jin — Wicked City",
+      "prompt": "jin",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Jingoro — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "jingoro",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Jiro Agino — Toki no Tabibito: Time Stranger",
+      "prompt": "jiro agino",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Jirou Takagi — Lily C.A.T.",
+      "prompt": "jirou takagi",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Jirou — The Dagger of Kamui",
+      "prompt": "jirou",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Job John — Mobile Suit Gundam",
+      "prompt": "job john",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Joe Shimamura — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "joe shimamura",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Joe — Crusher Joe: The Movie",
+      "prompt": "joe",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Johann Abraham Revil — Mobile Suit Gundam",
+      "prompt": "johann abraham revil",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Joliver Ira — The Ideon: Be Invoked",
+      "prompt": "joliver ira",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Jomy Marquis Shin — Toward the Terra",
+      "prompt": "jomy marquis shin",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Jonah Matsuka — Toward the Terra",
+      "prompt": "jonah matsuka",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Jonah Mature — Crusher Joe: The Movie",
+      "prompt": "jonah mature",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Jorjibel — Captain Harlock Space Pirate",
+      "prompt": "jorjibel",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Josephine Barry — Anne of Green Gables",
+      "prompt": "josephine barry",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Josie Pye — Anne of Green Gables",
+      "prompt": "josie pye",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Jouhouya Baba — Demon City Shinjuku",
+      "prompt": "jouhouya baba",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Judau Ashta — Mobile Suit Gundam ZZ",
+      "prompt": "judau ashta",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Julie Rochelle — The Dagger of Kamui",
+      "prompt": "julie rochelle",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Juneau Cassidy — Crystal Triangle",
+      "prompt": "juneau cassidy",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Junko — Battle Royal High School",
+      "prompt": "junko",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Junpei Koganei — Bouken Shite mo Ii Koro",
+      "prompt": "junpei koganei",
+      "series": "Bouken Shite mo Ii Koro"
+    },
+    {
+      "label": "Jurgis — Dirty Pair: Affair of Nolandia",
+      "prompt": "jurgis",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Juzo Okita — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "juzo okita",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Kachou — Cat's Eye",
+      "prompt": "kachou",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Kacricon Cacooler — Mobile Suit Zeta Gundam",
+      "prompt": "kacricon cacooler",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Kahm — Outlanders",
+      "prompt": "kahm",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Kai Shiden — Mobile Suit Gundam",
+      "prompt": "kai shiden",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Kai Shiden — Mobile Suit Zeta Gundam",
+      "prompt": "kai shiden",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Kaifun Lynn — Macross: Do You Remember Love?",
+      "prompt": "kaifun lynn",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Kaine Wakaba — Metal Armor Dragonar",
+      "prompt": "kaine wakaba",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Kaises M. Buyer — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "kaises m. buyer",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Kamaria Ray — Mobile Suit Gundam",
+      "prompt": "kamaria ray",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Kami — Dirty Pair (OVA)",
+      "prompt": "kami",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Kamille Bidan — Mobile Suit Gundam ZZ",
+      "prompt": "kamille bidan",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Kamille Bidan — Mobile Suit Zeta Gundam",
+      "prompt": "kamille bidan",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Kanae Hoshino — Galaxy Express 999 (Movie)",
+      "prompt": "kanae hoshino",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Kaoru — Night on the Galactic Railroad",
+      "prompt": "kaoru",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Kappanjo no Bunsenkou — Night on the Galactic Railroad",
+      "prompt": "kappanjo no bunsenkou",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Karala Ajiba — The Ideon: Be Invoked",
+      "prompt": "karala ajiba",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Karen — Cream Lemon Series",
+      "prompt": "karen",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Karina — Toward the Terra",
+      "prompt": "karina",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Karl Meiser — The Poem of Wind and Trees",
+      "prompt": "karl meiser",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Kasha Imhof — The Ideon: Be Invoked",
+      "prompt": "kasha imhof",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Kashi no Kimori no Obaba — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "kashi no kimori no obaba",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Kasumi Tendou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "kasumi tendou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Kasumi Tendou — Ranma ½: Nihao My Concubine",
+      "prompt": "kasumi tendou",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Kasumi Tendou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "kasumi tendou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Katherine Rii — Voltes V",
+      "prompt": "katherine rii",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Katherine — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "katherine",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Katz Hawin — Mobile Suit Gundam",
+      "prompt": "katz hawin",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Katz Hawin — Mobile Suit Zeta Gundam",
+      "prompt": "katz hawin",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Kayra Su — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "kayra su",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Kazuto Nagato — Armored Fleet Dairugger XV",
+      "prompt": "kazuto nagato",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Kazuya Hatta — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "kazuya hatta",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Kei Yuki — Captain Harlock Space Pirate",
+      "prompt": "kei yuki",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Kei Yung — Gundress",
+      "prompt": "kei yung",
+      "series": "Gundress"
+    },
+    {
+      "label": "Kei — Dirty Pair (OVA)",
+      "prompt": "kei",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Kei — Dirty Pair: Affair of Nolandia",
+      "prompt": "kei",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Kei — Dirty Pair: Project Eden",
+      "prompt": "kei",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Keisatsu Shochou — Night on the Galactic Railroad",
+      "prompt": "keisatsu shochou",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Keith Anyan — Toward the Terra",
+      "prompt": "keith anyan",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Kelveros — Gundress",
+      "prompt": "kelveros",
+      "series": "Gundress"
+    },
+    {
+      "label": "Kenichi Gou — Voltes V",
+      "prompt": "kenichi gou",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Kenshou Santilla — Hyper Combat Unit Dangaioh",
+      "prompt": "kenshou santilla",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Kentarou Gou — Voltes V",
+      "prompt": "kentarou gou",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Khaidenn Le Masire — Royal Space Force: The Wings of Honnêamise",
+      "prompt": "khaidenn le masire",
+      "series": "Royal Space Force: The Wings of Honnêamise"
+    },
+    {
+      "label": "Kiira — Cream Lemon Series",
+      "prompt": "kiira",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Kikai Hakushaku — Galaxy Express 999 (Movie)",
+      "prompt": "kikai hakushaku",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Kikka Kitamoto — Mobile Suit Gundam",
+      "prompt": "kikka kitamoto",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Kikka Kitamoto — Mobile Suit Zeta Gundam",
+      "prompt": "kikka kitamoto",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Kilarul — The Ideon: Be Invoked",
+      "prompt": "kilarul",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Kilkel — Hyper Combat Unit Dangaioh",
+      "prompt": "kilkel",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Killy — Crusher Joe: The Movie",
+      "prompt": "killy",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Kim Kabirov — Macross: Do You Remember Love?",
+      "prompt": "kim kabirov",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Kim — Birth",
+      "prompt": "kim",
+      "series": "Birth"
+    },
+    {
+      "label": "Kirika — Captain Harlock Space Pirate",
+      "prompt": "kirika",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Kirin — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "kirin",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Kitty Kitten — The Ideon: Be Invoked",
+      "prompt": "kitty kitten",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Kodachi Kunou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "kodachi kunou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Kodachi Kunou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "kodachi kunou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Koichiro Kamishiro — Crystal Triangle",
+      "prompt": "koichiro kamishiro",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Komaba Ikenokami — Body Jack: Tanoshii Yutai Ridatsu",
+      "prompt": "komaba ikenokami",
+      "series": "Body Jack: Tanoshii Yutai Ridatsu"
+    },
+    {
+      "label": "Koozunosuke Oguri — The Dagger of Kamui",
+      "prompt": "koozunosuke oguri",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Kouichi Zenigata — Lupin the 3rd Part 2",
+      "prompt": "kouichi zenigata",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Kouji Sugimoto — Metal Skin Panic MADOX-01",
+      "prompt": "kouji sugimoto",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "Koushi — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "koushi",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Kousuke Shirai — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "kousuke shirai",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Kumo Onna — Wicked City",
+      "prompt": "kumo onna",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Kundry — Once Upon A Time",
+      "prompt": "kundry",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Kuroko — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "kuroko",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Kurotowa — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "kurotowa",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Kurotowa — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "kurotowa",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Kurumi Kasuga — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "kurumi kasuga",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Kushana — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "kushana",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Kushana — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "kushana",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Kutcher — Dirty Pair (OVA)",
+      "prompt": "kutcher",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Kuukai — Crystal Triangle",
+      "prompt": "kuukai",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Kycilia Zabi — Mobile Suit Gundam",
+      "prompt": "kycilia zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Kyosuke Kasuga — Kimagure Orange Road TV Pilot",
+      "prompt": "kyosuke kasuga",
+      "series": "Kimagure Orange Road TV Pilot"
+    },
+    {
+      "label": "Kyosuke Kasuga — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "kyosuke kasuga",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Kyouko Mori — Cream Lemon Series",
+      "prompt": "kyouko mori",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Kyouko Otonashi — Maison Ikkoku: Final Chapter",
+      "prompt": "kyouko otonashi",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Kyouko Otowa — Aim for the Ace!: The Movie",
+      "prompt": "kyouko otowa",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Kyouya Izayoi — Demon City Shinjuku",
+      "prompt": "kyouya izayoi",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "La Andromeda Promethium II — Galaxy Express 999 (Movie)",
+      "prompt": "la andromeda promethium ii",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "La Andromeda Promethium II — Queen Millennia Movie",
+      "prompt": "la andromeda promethium ii",
+      "series": "Queen Millennia Movie"
+    },
+    {
+      "label": "Lahla — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "lahla",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Lalah Sune — Mobile Suit Gundam",
+      "prompt": "lalah sune",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Lalah Sune — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "lalah sune",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Lambda Nom — Hyper Combat Unit Dangaioh",
+      "prompt": "lambda nom",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Lancelot — Once Upon A Time",
+      "prompt": "lancelot",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Lang Plato — Metal Armor Dragonar",
+      "prompt": "lang plato",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Lastelle no Haha — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "lastelle no haha",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Lastelle no Haha — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "lastelle no haha",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Lastelle — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "lastelle",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Lastelle — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "lastelle",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Laurant — Armored Fleet Dairugger XV",
+      "prompt": "laurant",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Laurette Bradley — Anne of Green Gables",
+      "prompt": "laurette bradley",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Ledania François — Natsu e no Tobira",
+      "prompt": "ledania françois",
+      "series": "Natsu e no Tobira"
+    },
+    {
+      "label": "Lee Sue Min — Metal Armor Dragonar",
+      "prompt": "lee sue min",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Leina Ashta — Mobile Suit Gundam ZZ",
+      "prompt": "leina ashta",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Leona Ozaki — Dominion Tank Police",
+      "prompt": "leona ozaki",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Leona Ozaki — New Dominion Tank Police",
+      "prompt": "leona ozaki",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Leopard Error Franken-bach — Queen Millennia Movie",
+      "prompt": "leopard error franken-bach",
+      "series": "Queen Millennia Movie"
+    },
+    {
+      "label": "Lesphina — Neo Heroic Fantasia Arion",
+      "prompt": "lesphina",
+      "series": "Neo Heroic Fantasia Arion"
+    },
+    {
+      "label": "Letz Cofan — Mobile Suit Gundam",
+      "prompt": "letz cofan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Letz Cofan — Mobile Suit Zeta Gundam",
+      "prompt": "letz cofan",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Levih Rah — Demon City Shinjuku",
+      "prompt": "levih rah",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Li Suiryuu — Dirty Pair (OVA)",
+      "prompt": "li suiryuu",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Light Newman — Metal Armor Dragonar",
+      "prompt": "light newman",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Lightning — Megazone 23 Part II",
+      "prompt": "lightning",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Lila Milla Rira — Mobile Suit Zeta Gundam",
+      "prompt": "lila milla rira",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Lily Jones — Anne of Green Gables",
+      "prompt": "lily jones",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Lin Formossa — The Ideon: Be Invoked",
+      "prompt": "lin formossa",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Lind Allen — Natsu e no Tobira",
+      "prompt": "lind allen",
+      "series": "Natsu e no Tobira"
+    },
+    {
+      "label": "Linda Plato — Metal Armor Dragonar",
+      "prompt": "linda plato",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Lingam — Leda: The Fantastic Adventure of Yohko",
+      "prompt": "lingam",
+      "series": "Leda: The Fantastic Adventure of Yohko"
+    },
+    {
+      "label": "Liu Bei — Sangokushi",
+      "prompt": "liu bei",
+      "series": "Sangokushi"
+    },
+    {
+      "label": "Loki — Crusher Joe: The Movie",
+      "prompt": "loki",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Lola — Captain Harlock Space Pirate",
+      "prompt": "lola",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Lord Ramorue — Cream Lemon Series",
+      "prompt": "lord ramorue",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Lotta Banda — The Ideon: Be Invoked",
+      "prompt": "lotta banda",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Lou Piper — The Ideon: Be Invoked",
+      "prompt": "lou piper",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Lt. Charles Brenton — Dominion Tank Police",
+      "prompt": "lt. charles brenton",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Lt. Charles Brenton — New Dominion Tank Police",
+      "prompt": "lt. charles brenton",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Lt. Col. Bard — Crusher Joe: The Movie",
+      "prompt": "lt. col. bard",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Lucia — Captain Harlock Space Pirate",
+      "prompt": "lucia",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Lui — Castle in the Sky",
+      "prompt": "lui",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Luke Dalton — Vampire Hunter D",
+      "prompt": "luke dalton",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Lum no Chichi — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "lum no chichi",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Lum no Haha — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "lum no haha",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Lum — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "lum",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Lum — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "lum",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Lum — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "lum",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Luna — Dragon Knight",
+      "prompt": "luna",
+      "series": "Dragon Knight"
+    },
+    {
+      "label": "Lunan — Mobile Suit Gundam ZZ",
+      "prompt": "lunan",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Lunlun Flower — Angel",
+      "prompt": "lunlun flower",
+      "series": "Angel"
+    },
+    {
+      "label": "Lychee — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "lychee",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Lyle — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "lyle",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "M'Quve — Mobile Suit Gundam",
+      "prompt": "m'quve",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "M-66 — Black Magic M-66",
+      "prompt": "m-66",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Maboroshi Mine — Crystal Triangle",
+      "prompt": "maboroshi mine",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Mack Chakker — Armored Fleet Dairugger XV",
+      "prompt": "mack chakker",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Madame Beryl — Dirty Pair (OVA)",
+      "prompt": "madame beryl",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Madoka Ayukawa — Kimagure Orange Road TV Pilot",
+      "prompt": "madoka ayukawa",
+      "series": "Kimagure Orange Road TV Pilot"
+    },
+    {
+      "label": "Madoka Ayukawa — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "madoka ayukawa",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Madoka no Ane — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "madoka no ane",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Maetel — Galaxy Express 999 (Movie)",
+      "prompt": "maetel",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Maetel — Galaxy Express 999: Claire of the Glass",
+      "prompt": "maetel",
+      "series": "Galaxy Express 999: Claire of the Glass"
+    },
+    {
+      "label": "Maetel — Galaxy Express 999: Eternal Traveler Emeraldas",
+      "prompt": "maetel",
+      "series": "Galaxy Express 999: Eternal Traveler Emeraldas"
+    },
+    {
+      "label": "Mai Yumekanou — Megazone 23",
+      "prompt": "mai yumekanou",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Mai — Cream Lemon Series",
+      "prompt": "mai",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Maki Aikawa — Aim for the Ace!: The Movie",
+      "prompt": "maki aikawa",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Maki Oyamada — Lupin the 3rd Part 2",
+      "prompt": "maki oyamada",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Makie — Wicked City",
+      "prompt": "makie",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Malaya — Dominion Tank Police",
+      "prompt": "malaya",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Mallygan — Mobile Suit Gundam",
+      "prompt": "mallygan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Manami Kasuga — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "manami kasuga",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Manna — Royal Space Force: The Wings of Honnêamise",
+      "prompt": "manna",
+      "series": "Royal Space Force: The Wings of Honnêamise"
+    },
+    {
+      "label": "Marceau — Night on the Galactic Railroad",
+      "prompt": "marceau",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Marcia Asano — Gundress",
+      "prompt": "marcia asano",
+      "series": "Gundress"
+    },
+    {
+      "label": "Marcia — California Crisis: Gun Salvo",
+      "prompt": "marcia",
+      "series": "California Crisis: Gun Salvo"
+    },
+    {
+      "label": "Mari — Project A-ko",
+      "prompt": "mari",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Maria Shin — Toward the Terra",
+      "prompt": "maria shin",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Marilla Cuthbert — Anne of Green Gables",
+      "prompt": "marilla cuthbert",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Marin — Once Upon A Time",
+      "prompt": "marin",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Marion Fiesse — Natsu e no Tobira",
+      "prompt": "marion fiesse",
+      "series": "Natsu e no Tobira"
+    },
+    {
+      "label": "Mark Twain — The Dagger of Kamui",
+      "prompt": "mark twain",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Marker Clan — Mobile Suit Gundam",
+      "prompt": "marker clan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Marmot — Guyver: Out of Control",
+      "prompt": "marmot",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Mary Joe — Anne of Green Gables",
+      "prompt": "mary joe",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Mash — Mobile Suit Gundam",
+      "prompt": "mash",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Mashymre Cello — Mobile Suit Gundam ZZ",
+      "prompt": "mashymre cello",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Master — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "master",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Masu Tsunajima — Captain Harlock Space Pirate",
+      "prompt": "masu tsunajima",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Matilda Ajan — Mobile Suit Gundam",
+      "prompt": "matilda ajan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Matthew Cuthbert — Anne of Green Gables",
+      "prompt": "matthew cuthbert",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Matti Tohn — Royal Space Force: The Wings of Honnêamise",
+      "prompt": "matti tohn",
+      "series": "Royal Space Force: The Wings of Honnêamise"
+    },
+    {
+      "label": "Maximilian Jenius — Macross: Do You Remember Love?",
+      "prompt": "maximilian jenius",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Mayu Ooyama — Captain Harlock Space Pirate",
+      "prompt": "mayu ooyama",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Megane — Dominion Tank Police",
+      "prompt": "megane",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Megane — New Dominion Tank Police",
+      "prompt": "megane",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Megumi Koyama — Battle Royal High School",
+      "prompt": "megumi koyama",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Megumi Oka — Voltes V",
+      "prompt": "megumi oka",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Megumi — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "megumi",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Meio Plato — Metal Armor Dragonar",
+      "prompt": "meio plato",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Meizo — Captain Harlock Space Pirate",
+      "prompt": "meizo",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Melon Ganimard — Lupin the 3rd Part 2",
+      "prompt": "melon ganimard",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Melos — Hashire Melos",
+      "prompt": "melos",
+      "series": "Hashire Melos"
+    },
+    {
+      "label": "Mendou no Chichi — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "mendou no chichi",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Mephisto — Demon City Shinjuku",
+      "prompt": "mephisto",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Meran — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "meran",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Michelle Iga — Gundress",
+      "prompt": "michelle iga",
+      "series": "Gundress"
+    },
+    {
+      "label": "Midori — Captain Harlock Space Pirate",
+      "prompt": "midori",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Midori — Cream Lemon Series",
+      "prompt": "midori",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Midou — Hyper Combat Unit Dangaioh",
+      "prompt": "midou",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Miharu Ratokie — Mobile Suit Gundam",
+      "prompt": "miharu ratokie",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Miime — Captain Harlock Space Pirate",
+      "prompt": "miime",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Mikado Sanzenin — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "mikado sanzenin",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Mike Hamilton — Lily C.A.T.",
+      "prompt": "mike hamilton",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Milia Fallyna — Macross: Do You Remember Love?",
+      "prompt": "milia fallyna",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Milk — Cream Lemon Series",
+      "prompt": "milk",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Milly Childer — Mobile Suit Gundam ZZ",
+      "prompt": "milly childer",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Mina Katsuki — Crystal Triangle",
+      "prompt": "mina katsuki",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Minato — Crystal Triangle",
+      "prompt": "minato",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Mineva Zabi — Mobile Suit Gundam ZZ",
+      "prompt": "mineva zabi",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Mineva Zabi — Mobile Suit Zeta Gundam",
+      "prompt": "mineva zabi",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Minister Allan — Anne of Green Gables",
+      "prompt": "minister allan",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Minmay Lynn — Macross: Do You Remember Love?",
+      "prompt": "minmay lynn",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Minnie Andrews — Anne of Green Gables",
+      "prompt": "minnie andrews",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Minnie May Barry — Anne of Green Gables",
+      "prompt": "minnie may barry",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Minori — Magical Twilight",
+      "prompt": "minori",
+      "series": "Magical Twilight"
+    },
+    {
+      "label": "Mirai Yashima — Mobile Suit Gundam",
+      "prompt": "mirai yashima",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Mirai Yashima — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "mirai yashima",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Mirai Yashima — Mobile Suit Zeta Gundam",
+      "prompt": "mirai yashima",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Miranda Keats — Armored Fleet Dairugger XV",
+      "prompt": "miranda keats",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Misa Hayase — Macross: Do You Remember Love?",
+      "prompt": "misa hayase",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Misaka — Battle Royal High School",
+      "prompt": "misaka",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Miss Carolyn — Lily C.A.T.",
+      "prompt": "miss carolyn",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Missiny — Dirty Pair: Affair of Nolandia",
+      "prompt": "missiny",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Mister X — Lupin the 3rd Part 2",
+      "prompt": "mister x",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Mito — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "mito",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Mito — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "mito",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Mitsuhide Akechi — Toki no Tabibito: Time Stranger",
+      "prompt": "mitsuhide akechi",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Mitsuko Asatani — Cat's Eye",
+      "prompt": "mitsuko asatani",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Mitsuko Daiba — Captain Harlock Space Pirate",
+      "prompt": "mitsuko daiba",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Mitsuko Inada — The Star of Cottonland",
+      "prompt": "mitsuko inada",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Mitsuru Kiruta — Captain Harlock Space Pirate",
+      "prompt": "mitsuru kiruta",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Mitsuyo Gou — Voltes V",
+      "prompt": "mitsuyo gou",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Miwa Wakaba — Bouken Shite mo Ii Koro",
+      "prompt": "miwa wakaba",
+      "series": "Bouken Shite mo Ii Koro"
+    },
+    {
+      "label": "Miyabi Koto — Crystal Triangle",
+      "prompt": "miyabi koto",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Miyu — Captain Harlock Space Pirate",
+      "prompt": "miyu",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Mizu Oni — Demon City Shinjuku",
+      "prompt": "mizu oni",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Mizuki Segawa — Guyver: Out of Control",
+      "prompt": "mizuki segawa",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Moera Fatom — The Ideon: Be Invoked",
+      "prompt": "moera fatom",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Mogh — Landlock",
+      "prompt": "mogh",
+      "series": "Landlock"
+    },
+    {
+      "label": "Mohican — Dominion Tank Police",
+      "prompt": "mohican",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Momo — Outlanders",
+      "prompt": "momo",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Mondo Agake — Mobile Suit Gundam ZZ",
+      "prompt": "mondo agake",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Monga — Birth",
+      "prompt": "monga",
+      "series": "Birth"
+    },
+    {
+      "label": "Monica Ivanov — Lupin the 3rd Part 2",
+      "prompt": "monica ivanov",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Monlon — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "monlon",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Morgan Scott — Lily C.A.T.",
+      "prompt": "morgan scott",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Mori Hiroki — Megazone 23",
+      "prompt": "mori hiroki",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Morlock — Balthus: Tia's Radiance",
+      "prompt": "morlock",
+      "series": "Balthus: Tia's Radiance"
+    },
+    {
+      "label": "Moroboshi Ataru no Haha — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "moroboshi ataru no haha",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Moroboshi Ataru no Haha — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "moroboshi ataru no haha",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Moroboshi Ataru no Haha — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "moroboshi ataru no haha",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Mosk Han — Mobile Suit Gundam",
+      "prompt": "mosk han",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Mother Eliza — Toward the Terra",
+      "prompt": "mother eliza",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Motro — Castle in the Sky",
+      "prompt": "motro",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Mouar Pharoah — Mobile Suit Zeta Gundam",
+      "prompt": "mouar pharoah",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Mouro Shougun — Castle in the Sky",
+      "prompt": "mouro shougun",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Moushou Goutilla — Hyper Combat Unit Dangaioh",
+      "prompt": "moushou goutilla",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Mousse — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "mousse",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Mousse — Ranma ½: Nihao My Concubine",
+      "prompt": "mousse",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Mousse — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "mousse",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Moya Kirigas — Armored Fleet Dairugger XV",
+      "prompt": "moya kirigas",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Mr. Kage — Wicked City",
+      "prompt": "mr. kage",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Mrs. Allan — Anne of Green Gables",
+      "prompt": "mrs. allan",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Mrs. Barry — Anne of Green Gables",
+      "prompt": "mrs. barry",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Mughi — Dirty Pair (OVA)",
+      "prompt": "mughi",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Mughi — Dirty Pair: Affair of Nolandia",
+      "prompt": "mughi",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Mughi — Dirty Pair: Project Eden",
+      "prompt": "mughi",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Mujaki — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "mujaki",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Murem — Captain Harlock Space Pirate",
+      "prompt": "murem",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Muriel Stacy — Anne of Green Gables",
+      "prompt": "muriel stacy",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Musengishi — Night on the Galactic Railroad",
+      "prompt": "musengishi",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Muska — Castle in the Sky",
+      "prompt": "muska",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Nabiki Tendou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "nabiki tendou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Nabiki Tendou — Ranma ½: Nihao My Concubine",
+      "prompt": "nabiki tendou",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Nabiki Tendou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "nabiki tendou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Nakamura — Black Magic M-66",
+      "prompt": "nakamura",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Nakano — Battle Royal High School",
+      "prompt": "nakano",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Nakano — Body Jack: Tanoshii Yutai Ridatsu",
+      "prompt": "nakano",
+      "series": "Body Jack: Tanoshii Yutai Ridatsu"
+    },
+    {
+      "label": "Nakao — Megazone 23",
+      "prompt": "nakao",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Nakao — Megazone 23 Part II",
+      "prompt": "nakao",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Nam — Birth",
+      "prompt": "nam",
+      "series": "Birth"
+    },
+    {
+      "label": "Nanai Miguel — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "nanai miguel",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Nancy Strauch — Lily C.A.T.",
+      "prompt": "nancy strauch",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Nanmo — Dirty Pair: Affair of Nolandia",
+      "prompt": "nanmo",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Nanmo — Dirty Pair: Project Eden",
+      "prompt": "nanmo",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Nao — Outlanders",
+      "prompt": "nao",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Naomi Hayakawa — Cream Lemon Series",
+      "prompt": "naomi hayakawa",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Narrator — Anne of Green Gables",
+      "prompt": "narrator",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Narrator — Captain Harlock Space Pirate",
+      "prompt": "narrator",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Narrator — Mobile Suit Gundam",
+      "prompt": "narrator",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Narrator — Ringing Bell",
+      "prompt": "narrator",
+      "series": "Ringing Bell"
+    },
+    {
+      "label": "Narrator — Vampire Hunter D",
+      "prompt": "narrator",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Nausicaä — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "nausicaä",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Nausicaä — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "nausicaä",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Nekomania — The Star of Cottonland",
+      "prompt": "nekomania",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Neris — Legend of Lyon Flare",
+      "prompt": "neris",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Nike — Appleseed (BD)",
+      "prompt": "nike",
+      "series": "Appleseed (BD)"
+    },
+    {
+      "label": "Nike — Appleseed (DVD)",
+      "prompt": "nike",
+      "series": "Appleseed (DVD)"
+    },
+    {
+      "label": "Nobunaga Oda — Toki no Tabibito: Time Stranger",
+      "prompt": "nobunaga oda",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Nobuo Yamazaki — Toki no Tabibito: Time Stranger",
+      "prompt": "nobuo yamazaki",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Noera — California Crisis: Gun Salvo",
+      "prompt": "noera",
+      "series": "California Crisis: Gun Salvo"
+    },
+    {
+      "label": "Norio Yuzuki — Pink no Curtain",
+      "prompt": "norio yuzuki",
+      "series": "Pink no Curtain"
+    },
+    {
+      "label": "Norma — Crusher Joe: The Movie",
+      "prompt": "norma",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Nosaku — Landlock",
+      "prompt": "nosaku",
+      "series": "Landlock"
+    },
+    {
+      "label": "Nouveau — Angel",
+      "prompt": "nouveau",
+      "series": "Angel"
+    },
+    {
+      "label": "Nozomu Nikaido — Maison Ikkoku: Final Chapter",
+      "prompt": "nozomu nikaido",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Numata — Crystal Triangle",
+      "prompt": "numata",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Obaba — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "obaba",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Obaba — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "obaba",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Obaba — Toki no Tabibito: Time Stranger",
+      "prompt": "obaba",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "October Saran — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "october saran",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Okami-san — Castle in the Sky",
+      "prompt": "okami-san",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Omur Fang — Mobile Suit Gundam",
+      "prompt": "omur fang",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Onsen-Mark — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "onsen-mark",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Oomu — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "oomu",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Oomu — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "oomu",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Oran — Dirty Pair: Affair of Nolandia",
+      "prompt": "oran",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Ortega — Mobile Suit Gundam",
+      "prompt": "ortega",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Oscar François de Jarjayes — Lupin the 3rd Part 2",
+      "prompt": "oscar françois de jarjayes",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Oscar — Hyper Combat Unit Dangaioh",
+      "prompt": "oscar",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Oyaruru — The Dagger of Kamui",
+      "prompt": "oyaruru",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Oyuki — The Dagger of Kamui",
+      "prompt": "oyuki",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Ozaki — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "ozaki",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Paco — Black Magic M-66",
+      "prompt": "paco",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Pai Thunder — Hyper Combat Unit Dangaioh",
+      "prompt": "pai thunder",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Paolo Cassius — Mobile Suit Gundam",
+      "prompt": "paolo cassius",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Paptimus Scirocco — Mobile Suit Zeta Gundam",
+      "prompt": "paptimus scirocco",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Pascal Biquet — The Poem of Wind and Trees",
+      "prompt": "pascal biquet",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Patty Ellington — Armored Fleet Dairugger XV",
+      "prompt": "patty ellington",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Pazu — Castle in the Sky",
+      "prompt": "pazu",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Pejite Shichou — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "pejite shichou",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Pejite Shichou — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "pejite shichou",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Perm — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "perm",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Perm — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "perm",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Perm — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "perm",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Persia — Mobile Suit Gundam",
+      "prompt": "persia",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Peruru — Cream Lemon Series",
+      "prompt": "peruru",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Phantoma Mark III — Lupin the 3rd Part 2",
+      "prompt": "phantoma mark iii",
+      "series": "Lupin the 3rd Part 2"
+    },
+    {
+      "label": "Physis — Toward the Terra",
+      "prompt": "physis",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Pirarl — Once Upon A Time",
+      "prompt": "pirarl",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Ple Two — Mobile Suit Gundam ZZ",
+      "prompt": "ple two",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Pom Jii-san — Castle in the Sky",
+      "prompt": "pom jii-san",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Pon Bon Hon — Outlanders",
+      "prompt": "pon bon hon",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Prime Minister — Captain Harlock Space Pirate",
+      "prompt": "prime minister",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Prince Heinel — Voltes V",
+      "prompt": "prince heinel",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Princess Tamara — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "princess tamara",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Professor Aihn — Captain Harlock Space Pirate",
+      "prompt": "professor aihn",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Professor Hamaguchi — Voltes V",
+      "prompt": "professor hamaguchi",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Professor Kusco — Captain Harlock Space Pirate",
+      "prompt": "professor kusco",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Professor Sakunji — Voltes V",
+      "prompt": "professor sakunji",
+      "series": "Voltes V"
+    },
+    {
+      "label": "Progress — Outlanders",
+      "prompt": "progress",
+      "series": "Outlanders"
+    },
+    {
+      "label": "Pyunma — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "pyunma",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Quamzin Kravshera — Macross: Do You Remember Love?",
+      "prompt": "quamzin kravshera",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Queen Neina — Dragon Knight",
+      "prompt": "queen neina",
+      "series": "Dragon Knight"
+    },
+    {
+      "label": "Quess Paraya — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "quess paraya",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Rachel Lynde — Anne of Green Gables",
+      "prompt": "rachel lynde",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Rackal — Armored Fleet Dairugger XV",
+      "prompt": "rackal",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Rafflesia — Captain Harlock Space Pirate",
+      "prompt": "rafflesia",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Rai Aguni — Demon City Shinjuku",
+      "prompt": "rai aguni",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Raike — Cream Lemon Series",
+      "prompt": "raike",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Rakan Dahkaran — Mobile Suit Gundam ZZ",
+      "prompt": "rakan dahkaran",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Rakko — Megazone 23 Part II",
+      "prompt": "rakko",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Ramba Ral — Mobile Suit Gundam",
+      "prompt": "ramba ral",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Ramika — Vampire Hunter D",
+      "prompt": "ramika",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Ran — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "ran",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Ranko Midorikawa — Aim for the Ace!: The Movie",
+      "prompt": "ranko midorikawa",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Ranma Saotome — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "ranma saotome",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Ranma Saotome — Ranma ½: Nihao My Concubine",
+      "prompt": "ranma saotome",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Ranma Saotome — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "ranma saotome",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Ranmaru Mori — Toki no Tabibito: Time Stranger",
+      "prompt": "ranmaru mori",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Raphael — The Star of Cottonland",
+      "prompt": "raphael",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Rapo Fam — The Ideon: Be Invoked",
+      "prompt": "rapo fam",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Rasa — Birth",
+      "prompt": "rasa",
+      "series": "Birth"
+    },
+    {
+      "label": "Rasara Moon — Mobile Suit Gundam ZZ",
+      "prompt": "rasara moon",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Rayna — Megazone 23 Part II",
+      "prompt": "rayna",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Reccoa Londe — Mobile Suit Zeta Gundam",
+      "prompt": "reccoa londe",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Red Commando — Dominion Tank Police",
+      "prompt": "red commando",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Reed — Mobile Suit Gundam",
+      "prompt": "reed",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Rei — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "rei",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Reika Ryuuzaki — Aim for the Ace!: The Movie",
+      "prompt": "reika ryuuzaki",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Rezin Schnyder — Mobile Suit Gundam: Char's Counterattack",
+      "prompt": "rezin schnyder",
+      "series": "Mobile Suit Gundam: Char's Counterattack"
+    },
+    {
+      "label": "Richard Leakey — Black Magic M-66",
+      "prompt": "richard leakey",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Ricky — Crusher Joe: The Movie",
+      "prompt": "ricky",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Rico — Black Magic M-66",
+      "prompt": "rico",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Rie Komatsuzaki — Cream Lemon Series",
+      "prompt": "rie komatsuzaki",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Riki Hyoudou — Battle Royal High School",
+      "prompt": "riki hyoudou",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Riquinni Nonderaiko — Royal Space Force: The Wings of Honnêamise",
+      "prompt": "riquinni nonderaiko",
+      "series": "Royal Space Force: The Wings of Honnêamise"
+    },
+    {
+      "label": "Robot 444-1 — Manie Manie: Neo Tokyo",
+      "prompt": "robot 444-1",
+      "series": "Manie Manie: Neo Tokyo"
+    },
+    {
+      "label": "Roche — Armored Fleet Dairugger XV",
+      "prompt": "roche",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Rocket Ningen — Dirty Pair (OVA)",
+      "prompt": "rocket ningen",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Roger — Black Magic M-66",
+      "prompt": "roger",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Rol Kuran — Hyper Combat Unit Dangaioh",
+      "prompt": "rol kuran",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Rolland Chuan — Mobile Suit Gundam",
+      "prompt": "rolland chuan",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Roman Sonchou — Vampire Hunter D",
+      "prompt": "roman sonchou",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Rosamia Badam — Mobile Suit Zeta Gundam",
+      "prompt": "rosamia badam",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Rose Pattenton — Metal Armor Dragonar",
+      "prompt": "rose pattenton",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Rouba — Night on the Galactic Railroad",
+      "prompt": "rouba",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Roushi — Crystal Triangle",
+      "prompt": "roushi",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Roux Louka — Mobile Suit Gundam ZZ",
+      "prompt": "roux louka",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Roy Focker — Macross: Do You Remember Love?",
+      "prompt": "roy focker",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Ruby Gillis — Anne of Green Gables",
+      "prompt": "ruby gillis",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Ruda — Landlock",
+      "prompt": "ruda",
+      "series": "Landlock"
+    },
+    {
+      "label": "Rui Kisugi — Cat's Eye",
+      "prompt": "rui kisugi",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Ruko — Ogenki Clinic",
+      "prompt": "ruko",
+      "series": "Ogenki Clinic"
+    },
+    {
+      "label": "Runpenneko A — The Star of Cottonland",
+      "prompt": "runpenneko a",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Runpenneko B — The Star of Cottonland",
+      "prompt": "runpenneko b",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Ruu — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "ruu",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Ryou — Cream Lemon Series",
+      "prompt": "ryou",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Ryouga Hibiki — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "ryouga hibiki",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Ryouga Hibiki — Ranma ½: Nihao My Concubine",
+      "prompt": "ryouga hibiki",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Ryouga Hibiki — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "ryouga hibiki",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Ryu Jose — Mobile Suit Gundam",
+      "prompt": "ryu jose",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Ryuji Kouno — Cream Lemon Series",
+      "prompt": "ryuji kouno",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Ryuu Hijikata — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "ryuu hijikata",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Ryuunosuke Fujinami — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "ryuunosuke fujinami",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Ryuunosuke Fujinami — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "ryuunosuke fujinami",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Ryuunosuke no Chichi — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "ryuunosuke no chichi",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Ryuzu — Galaxy Express 999 (Movie)",
+      "prompt": "ryuzu",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Saba — Cyborg 009: Legend of the Super Galaxy",
+      "prompt": "saba",
+      "series": "Cyborg 009: Legend of the Super Galaxy"
+    },
+    {
+      "label": "Saburo Katou — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "saburo katou",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Sachi — Manie Manie: Neo Tokyo",
+      "prompt": "sachi",
+      "series": "Manie Manie: Neo Tokyo"
+    },
+    {
+      "label": "Sainess — Captain Harlock Space Pirate",
+      "prompt": "sainess",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Sakamoto — Maison Ikkoku: Final Chapter",
+      "prompt": "sakamoto",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Sakezo Sado — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "sakezo sado",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Saki — Captain Harlock Space Pirate",
+      "prompt": "saki",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Sakon Shima — Toki no Tabibito: Time Stranger",
+      "prompt": "sakon shima",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Sakura — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "sakura",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Sakura — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "sakura",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Sakura — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "sakura",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Sakuranbou — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "sakuranbou",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Sakuranbou — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "sakuranbou",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Sakuranbou — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "sakuranbou",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Sam Houston — Toward the Terra",
+      "prompt": "sam houston",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Sam — The Dagger of Kamui",
+      "prompt": "sam",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Samara Gallan — Dirty Pair: Affair of Nolandia",
+      "prompt": "samara gallan",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Sandy — Battle Royal High School",
+      "prompt": "sandy",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Sanpei — The Dagger of Kamui",
+      "prompt": "sanpei",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Saotome — Maison Ikkoku: Final Chapter",
+      "prompt": "saotome",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Sara — Cream Lemon Series",
+      "prompt": "sara",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Sarah Nakamori — Cat's Eye",
+      "prompt": "sarah nakamori",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Sarah Zabiarov — Mobile Suit Zeta Gundam",
+      "prompt": "sarah zabiarov",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Sarasa Moon — Mobile Suit Gundam ZZ",
+      "prompt": "sarasa moon",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Sasuke Sarugakure — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "sasuke sarugakure",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Satoshi — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "satoshi",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Satoshi — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "satoshi",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Satoshi — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "satoshi",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Sayaka Rama — Demon City Shinjuku",
+      "prompt": "sayaka rama",
+      "series": "Demon City Shinjuku"
+    },
+    {
+      "label": "Sayla Mass — Mobile Suit Gundam",
+      "prompt": "sayla mass",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Sayla Mass — Mobile Suit Gundam ZZ",
+      "prompt": "sayla mass",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Sayoko Kuroki — Maison Ikkoku: Final Chapter",
+      "prompt": "sayoko kuroki",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Sayuri — The Dagger of Kamui",
+      "prompt": "sayuri",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "School Principal — Cream Lemon Series",
+      "prompt": "school principal",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Seiji Komatsu — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "seiji komatsu",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Seinen — Night on the Galactic Railroad",
+      "prompt": "seinen",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Seki Ray Shiroe — Toward the Terra",
+      "prompt": "seki ray shiroe",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Selen — Queen Millennia Movie",
+      "prompt": "selen",
+      "series": "Queen Millennia Movie"
+    },
+    {
+      "label": "Selinuntius — Hashire Melos",
+      "prompt": "selinuntius",
+      "series": "Hashire Melos"
+    },
+    {
+      "label": "Seneca — Neo Heroic Fantasia Arion",
+      "prompt": "seneca",
+      "series": "Neo Heroic Fantasia Arion"
+    },
+    {
+      "label": "Sensei Gakusha — Night on the Galactic Railroad",
+      "prompt": "sensei gakusha",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Serge Battour — The Poem of Wind and Trees",
+      "prompt": "serge battour",
+      "series": "The Poem of Wind and Trees"
+    },
+    {
+      "label": "Serge Flora — Angel",
+      "prompt": "serge flora",
+      "series": "Angel"
+    },
+    {
+      "label": "Shachou — Wicked City",
+      "prompt": "shachou",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Shadow — Galaxy Express 999 (Movie)",
+      "prompt": "shadow",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Shalem — Once Upon A Time",
+      "prompt": "shalem",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Shammy Milliome — Macross: Do You Remember Love?",
+      "prompt": "shammy milliome",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Shampoo — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "shampoo",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Shampoo — Ranma ½: Nihao My Concubine",
+      "prompt": "shampoo",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Shampoo — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "shampoo",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Shasho — Galaxy Express 999 (Movie)",
+      "prompt": "shasho",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Shasho — Galaxy Express 999: Claire of the Glass",
+      "prompt": "shasho",
+      "series": "Galaxy Express 999: Claire of the Glass"
+    },
+    {
+      "label": "Shashou — Night on the Galactic Railroad",
+      "prompt": "shashou",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Shazara — Hyper Combat Unit Dangaioh",
+      "prompt": "shazara",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Sheeta — Castle in the Sky",
+      "prompt": "sheeta",
+      "series": "Castle in the Sky"
+    },
+    {
+      "label": "Sheryl Formossa — The Ideon: Be Invoked",
+      "prompt": "sheryl formossa",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Shichou — Dominion Tank Police",
+      "prompt": "shichou",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Shichou — New Dominion Tank Police",
+      "prompt": "shichou",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Shiela — Dragon Knight",
+      "prompt": "shiela",
+      "series": "Dragon Knight"
+    },
+    {
+      "label": "Shigeru Tomota — Megazone 23",
+      "prompt": "shigeru tomota",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Shiko Kotobuki — Project A-ko",
+      "prompt": "shiko kotobuki",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "Shingo — The Dagger of Kamui",
+      "prompt": "shingo",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Shinichi Hasegawa — Toki no Tabibito: Time Stranger",
+      "prompt": "shinichi hasegawa",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Shinji Ise — Armored Fleet Dairugger XV",
+      "prompt": "shinji ise",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Shinji Nakagawa — Megazone 23",
+      "prompt": "shinji nakagawa",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Shinobu Kai — Armored Fleet Dairugger XV",
+      "prompt": "shinobu kai",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Shinobu Miyake — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "shinobu miyake",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Shinobu Miyake — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "shinobu miyake",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Shinobu Miyake — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "shinobu miyake",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Shinpu — Dominion Tank Police",
+      "prompt": "shinpu",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Shinpu — New Dominion Tank Police",
+      "prompt": "shinpu",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Shiori Nagura — Metal Skin Panic MADOX-01",
+      "prompt": "shiori nagura",
+      "series": "Metal Skin Panic MADOX-01"
+    },
+    {
+      "label": "Shiraku — Captain Harlock Space Pirate",
+      "prompt": "shiraku",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Shirayuki-hime — Dirty Pair (OVA)",
+      "prompt": "shirayuki-hime",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Shiroi Fuku no Shoujo — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "shiroi fuku no shoujo",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Shirokage — Kamen no Ninja Akakage",
+      "prompt": "shirokage",
+      "series": "Kamen no Ninja Akakage"
+    },
+    {
+      "label": "Shirotsugh Lhadatt — Royal Space Force: The Wings of Honnêamise",
+      "prompt": "shirotsugh lhadatt",
+      "series": "Royal Space Force: The Wings of Honnêamise"
+    },
+    {
+      "label": "Shirou Sanada — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "shirou sanada",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Shizuka Namino — Captain Harlock Space Pirate",
+      "prompt": "shizuka namino",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Shochou — Dirty Pair (OVA)",
+      "prompt": "shochou",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Shochou — Dominion Tank Police",
+      "prompt": "shochou",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Shochou — New Dominion Tank Police",
+      "prompt": "shochou",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Shota Kreuz — Armored Fleet Dairugger XV",
+      "prompt": "shota kreuz",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Shou Fukamachi — Guyver: Out of Control",
+      "prompt": "shou fukamachi",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Shougo Yahagi — Megazone 23",
+      "prompt": "shougo yahagi",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Shougo Yahagi — Megazone 23 Part II",
+      "prompt": "shougo yahagi",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Shouzan Andou — The Dagger of Kamui",
+      "prompt": "shouzan andou",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Shuiichiro Yuki — Captain Harlock Space Pirate",
+      "prompt": "shuiichiro yuki",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Shun Mitaka — Maison Ikkoku: Final Chapter",
+      "prompt": "shun mitaka",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Shuutarou Mendou — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "shuutarou mendou",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Shuutarou Mendou — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "shuutarou mendou",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Shuutarou Mendou — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "shuutarou mendou",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Silvia Kakihana — Gundress",
+      "prompt": "silvia kakihana",
+      "series": "Gundress"
+    },
+    {
+      "label": "Sim — Armored Fleet Dairugger XV",
+      "prompt": "sim",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Simus Al Bakharov — Mobile Suit Gundam",
+      "prompt": "simus al bakharov",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Sirk — Armored Fleet Dairugger XV",
+      "prompt": "sirk",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Skeleton Taichou — Dominion Tank Police",
+      "prompt": "skeleton taichou",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "Sleggar Law — Mobile Suit Gundam",
+      "prompt": "sleggar law",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Slender — Mobile Suit Gundam",
+      "prompt": "slender",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Snake Women — Vampire Hunter D",
+      "prompt": "snake women",
+      "series": "Vampire Hunter D"
+    },
+    {
+      "label": "Soap Jou — Wicked City",
+      "prompt": "soap jou",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Socrat Teles — Armored Fleet Dairugger XV",
+      "prompt": "socrat teles",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Socrat Tes — Armored Fleet Dairugger XV",
+      "prompt": "socrat tes",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Soichirou-san — Maison Ikkoku: Final Chapter",
+      "prompt": "soichirou-san",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Soldier Blue — Toward the Terra",
+      "prompt": "soldier blue",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Soun Tendou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "soun tendou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Soun Tendou — Ranma ½: Nihao My Concubine",
+      "prompt": "soun tendou",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Soun Tendou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "soun tendou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Spencer Fujin — Anne of Green Gables",
+      "prompt": "spencer fujin",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Stampa Haroi — Mobile Suit Gundam ZZ",
+      "prompt": "stampa haroi",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Star — Mahou no Rouge Lipstick",
+      "prompt": "star",
+      "series": "Mahou no Rouge Lipstick"
+    },
+    {
+      "label": "Suguru — Battle Royal High School",
+      "prompt": "suguru",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Suikakujyu — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "suikakujyu",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Sunora — Captain Harlock Space Pirate",
+      "prompt": "sunora",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Supreme Commander Caponero — Armored Fleet Dairugger XV",
+      "prompt": "supreme commander caponero",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Susumu Kodai — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "susumu kodai",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Sybel — Black Magic M-66",
+      "prompt": "sybel",
+      "series": "Black Magic M-66"
+    },
+    {
+      "label": "Tactical Weapons Robot — Dirty Pair (OVA)",
+      "prompt": "tactical weapons robot",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Tadashi Daiba — Captain Harlock Space Pirate",
+      "prompt": "tadashi daiba",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Tadashi — Night on the Galactic Railroad",
+      "prompt": "tadashi",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Takako Houraiji — Gundress",
+      "prompt": "takako houraiji",
+      "series": "Gundress"
+    },
+    {
+      "label": "Takao Asagaya — Body Jack: Tanoshii Yutai Ridatsu",
+      "prompt": "takao asagaya",
+      "series": "Body Jack: Tanoshii Yutai Ridatsu"
+    },
+    {
+      "label": "Takashi Kasuga — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "takashi kasuga",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Takayuki Todou — Aim for the Ace!: The Movie",
+      "prompt": "takayuki todou",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Takeru Yamato — Dragon Knight",
+      "prompt": "takeru yamato",
+      "series": "Dragon Knight"
+    },
+    {
+      "label": "Taki Renzaburo — Wicked City",
+      "prompt": "taki renzaburo",
+      "series": "Wicked City"
+    },
+    {
+      "label": "Talan — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "talan",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Talos — Crusher Joe: The Movie",
+      "prompt": "talos",
+      "series": "Crusher Joe: The Movie"
+    },
+    {
+      "label": "Tapp Oceano — Metal Armor Dragonar",
+      "prompt": "tapp oceano",
+      "series": "Metal Armor Dragonar"
+    },
+    {
+      "label": "Tarouza — The Dagger of Kamui",
+      "prompt": "tarouza",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Tarsan Hakase — Hyper Combat Unit Dangaioh",
+      "prompt": "tarsan hakase",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Tasuku Izu — Armored Fleet Dairugger XV",
+      "prompt": "tasuku izu",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Tatewaki Kunou — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "tatewaki kunou",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Tatewaki Kunou — Ranma ½: Nihao My Concubine",
+      "prompt": "tatewaki kunou",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Tatewaki Kunou — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "tatewaki kunou",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Tatsuo Izumo — Armored Fleet Dairugger XV",
+      "prompt": "tatsuo izumo",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Tatsuo Nagumo — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "tatsuo nagumo",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Techno Gyabari — The Ideon: Be Invoked",
+      "prompt": "techno gyabari",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Teddy Phillips — Anne of Green Gables",
+      "prompt": "teddy phillips",
+      "series": "Anne of Green Gables"
+    },
+    {
+      "label": "Tem Ray — Mobile Suit Gundam",
+      "prompt": "tem ray",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Ten — Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "prompt": "ten",
+      "series": "Urusei Yatsura Movie 2: Beautiful Dreamer"
+    },
+    {
+      "label": "Ten — Urusei Yatsura Movie 3: Remember My Love",
+      "prompt": "ten",
+      "series": "Urusei Yatsura Movie 3: Remember My Love"
+    },
+    {
+      "label": "Ten — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "ten",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Tenin — Dirty Pair (OVA)",
+      "prompt": "tenin",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Tenkai — The Dagger of Kamui",
+      "prompt": "tenkai",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Tenshu — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "tenshu",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Teresa — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "teresa",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Teshusse — Captain Harlock Space Pirate",
+      "prompt": "teshusse",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Tetsu Kono — Cat's Eye",
+      "prompt": "tetsu kono",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Tetsuko Hayasaka — Toki no Tabibito: Time Stranger",
+      "prompt": "tetsuko hayasaka",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Tetsurou Hoshino — Galaxy Express 999 (Movie)",
+      "prompt": "tetsurou hoshino",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Tetsurou Hoshino — Galaxy Express 999: Claire of the Glass",
+      "prompt": "tetsurou hoshino",
+      "series": "Galaxy Express 999: Claire of the Glass"
+    },
+    {
+      "label": "Tetsuya Wakatsuki — Outlanders",
+      "prompt": "tetsuya wakatsuki",
+      "series": "Outlanders"
+    },
+    {
+      "label": "The Dorm Dean — Captain Harlock Space Pirate",
+      "prompt": "the dorm dean",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "The Twin Sisters — Captain Harlock Space Pirate",
+      "prompt": "the twin sisters",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Thunder Prince — Thunder Prince",
+      "prompt": "thunder prince",
+      "series": "Thunder Prince"
+    },
+    {
+      "label": "Tia — Balthus: Tia's Radiance",
+      "prompt": "tia",
+      "series": "Balthus: Tia's Radiance"
+    },
+    {
+      "label": "Tobimaro Mizunokoji — Urusei Yatsura Movie 4: Lum The Forever",
+      "prompt": "tobimaro mizunokoji",
+      "series": "Urusei Yatsura Movie 4: Lum The Forever"
+    },
+    {
+      "label": "Tobio Suwano — The Star of Cottonland",
+      "prompt": "tobio suwano",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Tochiro Ooyama — Captain Harlock Space Pirate",
+      "prompt": "tochiro ooyama",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Tochiro Ooyama — Galaxy Express 999 (Movie)",
+      "prompt": "tochiro ooyama",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Tochiro's Mother — Galaxy Express 999 (Movie)",
+      "prompt": "tochiro's mother",
+      "series": "Galaxy Express 999 (Movie)"
+    },
+    {
+      "label": "Toeto — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "toeto",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Toeto — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "toeto",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Tokio Suwano — The Star of Cottonland",
+      "prompt": "tokio suwano",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Tom Sawyer — The Adventures of Tom Sawyer",
+      "prompt": "tom sawyer",
+      "series": "The Adventures of Tom Sawyer"
+    },
+    {
+      "label": "Tomomi Murashita — Megazone 23",
+      "prompt": "tomomi murashita",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Tony — Toward the Terra",
+      "prompt": "tony",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Tooru — Battle Royal High School",
+      "prompt": "tooru",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Torel — Once Upon A Time",
+      "prompt": "torel",
+      "series": "Once Upon A Time"
+    },
+    {
+      "label": "Toritori — Night on the Galactic Railroad",
+      "prompt": "toritori",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Torolof — The Ideon: Be Invoked",
+      "prompt": "torolof",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Toshihiro Yuuki — Battle Royal High School",
+      "prompt": "toshihiro yuuki",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Toshio Utsumi — Cat's Eye",
+      "prompt": "toshio utsumi",
+      "series": "Cat's Eye"
+    },
+    {
+      "label": "Toshito Kutajima — Toki no Tabibito: Time Stranger",
+      "prompt": "toshito kutajima",
+      "series": "Toki no Tabibito: Time Stranger"
+    },
+    {
+      "label": "Toudaimori — Night on the Galactic Railroad",
+      "prompt": "toudaimori",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Touma — Ranma ½: Nihao My Concubine",
+      "prompt": "touma",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Toushou Mestilla — Hyper Combat Unit Dangaioh",
+      "prompt": "toushou mestilla",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Toyokura-sensei — Battle Royal High School",
+      "prompt": "toyokura-sensei",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Tsubasa Kurenai — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "tsubasa kurenai",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Tsukasa Tachibana — Magical Twilight",
+      "prompt": "tsukasa tachibana",
+      "series": "Magical Twilight"
+    },
+    {
+      "label": "Tsutomu Sugioka — Manie Manie: Neo Tokyo",
+      "prompt": "tsutomu sugioka",
+      "series": "Manie Manie: Neo Tokyo"
+    },
+    {
+      "label": "Tsuyu — The Dagger of Kamui",
+      "prompt": "tsuyu",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Twanning — Mobile Suit Gundam",
+      "prompt": "twanning",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Ukyo Kuonji — Ranma ½: Big Trouble in Nekonron, China",
+      "prompt": "ukyo kuonji",
+      "series": "Ranma ½: Big Trouble in Nekonron, China"
+    },
+    {
+      "label": "Ukyo Kuonji — Ranma ½: Nihao My Concubine",
+      "prompt": "ukyo kuonji",
+      "series": "Ranma ½: Nihao My Concubine"
+    },
+    {
+      "label": "Ukyo Kuonji — Ranma ½: One Flew Over the Kuno's Nest",
+      "prompt": "ukyo kuonji",
+      "series": "Ranma ½: One Flew Over the Kuno's Nest"
+    },
+    {
+      "label": "Umao — Kimagure Orange Road: I Want to Return to That Day",
+      "prompt": "umao",
+      "series": "Kimagure Orange Road: I Want to Return to That Day"
+    },
+    {
+      "label": "Ume — Project A-ko",
+      "prompt": "ume",
+      "series": "Project A-ko"
+    },
+    {
+      "label": "UniPuma — Dominion Tank Police",
+      "prompt": "unipuma",
+      "series": "Dominion Tank Police"
+    },
+    {
+      "label": "UniPuma — New Dominion Tank Police",
+      "prompt": "unipuma",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Uohachi no Shujin — The Star of Cottonland",
+      "prompt": "uohachi no shujin",
+      "series": "The Star of Cottonland"
+    },
+    {
+      "label": "Uraka — The Dagger of Kamui",
+      "prompt": "uraka",
+      "series": "The Dagger of Kamui"
+    },
+    {
+      "label": "Ursula Novak — The Ideon: Be Invoked",
+      "prompt": "ursula novak",
+      "series": "The Ideon: Be Invoked"
+    },
+    {
+      "label": "Valkyria Forsberg Lisker — Guyver: Out of Control",
+      "prompt": "valkyria forsberg lisker",
+      "series": "Guyver: Out of Control"
+    },
+    {
+      "label": "Vanessa Laird — Macross: Do You Remember Love?",
+      "prompt": "vanessa laird",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Vittorio Müller — New Dominion Tank Police",
+      "prompt": "vittorio müller",
+      "series": "New Dominion Tank Police"
+    },
+    {
+      "label": "Vrlitwhai Kridanik — Macross: Do You Remember Love?",
+      "prompt": "vrlitwhai kridanik",
+      "series": "Macross: Do You Remember Love?"
+    },
+    {
+      "label": "Wakasa — Armored Fleet Dairugger XV",
+      "prompt": "wakasa",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Walter Jack — Armored Fleet Dairugger XV",
+      "prompt": "walter jack",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Wat Tyler — Lily C.A.T.",
+      "prompt": "wat tyler",
+      "series": "Lily C.A.T."
+    },
+    {
+      "label": "Wattsman — Dirty Pair: Project Eden",
+      "prompt": "wattsman",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "William Shin — Toward the Terra",
+      "prompt": "william shin",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Wong Lee — Mobile Suit Gundam ZZ",
+      "prompt": "wong lee",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Wong Lee — Mobile Suit Zeta Gundam",
+      "prompt": "wong lee",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Woody Malden — Mobile Suit Gundam",
+      "prompt": "woody malden",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Wor — Ringing Bell",
+      "prompt": "wor",
+      "series": "Ringing Bell"
+    },
+    {
+      "label": "Xuneau — Armored Fleet Dairugger XV",
+      "prompt": "xuneau",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Yasuo Mutsu — Armored Fleet Dairugger XV",
+      "prompt": "yasuo mutsu",
+      "series": "Armored Fleet Dairugger XV"
+    },
+    {
+      "label": "Yattaran — Captain Harlock Space Pirate",
+      "prompt": "yattaran",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Yazan Gable — Mobile Suit Gundam ZZ",
+      "prompt": "yazan gable",
+      "series": "Mobile Suit Gundam ZZ"
+    },
+    {
+      "label": "Yazan Gable — Mobile Suit Zeta Gundam",
+      "prompt": "yazan gable",
+      "series": "Mobile Suit Zeta Gundam"
+    },
+    {
+      "label": "Yohko Asagiri — Leda: The Fantastic Adventure of Yohko",
+      "prompt": "yohko asagiri",
+      "series": "Leda: The Fantastic Adventure of Yohko"
+    },
+    {
+      "label": "Yokoshima Yousei no Chou — Battle Royal High School",
+      "prompt": "yokoshima yousei no chou",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Yoldo — Hyper Combat Unit Dangaioh",
+      "prompt": "yoldo",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Yoni — Leda: The Fantastic Adventure of Yohko",
+      "prompt": "yoni",
+      "series": "Leda: The Fantastic Adventure of Yohko"
+    },
+    {
+      "label": "Yoshikazu Aihara — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "yoshikazu aihara",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Yoshioka — Crystal Triangle",
+      "prompt": "yoshioka",
+      "series": "Crystal Triangle"
+    },
+    {
+      "label": "Yotsuya — Maison Ikkoku: Final Chapter",
+      "prompt": "yotsuya",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Youko Takayanagi — Battle Royal High School",
+      "prompt": "youko takayanagi",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Yousei Samanda — Hyper Combat Unit Dangaioh",
+      "prompt": "yousei samanda",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Yousei — Battle Royal High School",
+      "prompt": "yousei",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Youshou Dartilla — Hyper Combat Unit Dangaioh",
+      "prompt": "youshou dartilla",
+      "series": "Hyper Combat Unit Dangaioh"
+    },
+    {
+      "label": "Yui Takanaka — Megazone 23",
+      "prompt": "yui takanaka",
+      "series": "Megazone 23"
+    },
+    {
+      "label": "Yui Takanaka — Megazone 23 Part II",
+      "prompt": "yui takanaka",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Yuichiro Shiratori — Megazone 23 Part II",
+      "prompt": "yuichiro shiratori",
+      "series": "Megazone 23 Part II"
+    },
+    {
+      "label": "Yukari Godai — Maison Ikkoku: Final Chapter",
+      "prompt": "yukari godai",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Yuki Mori — Farewell to Space Battleship Yamato: In the Name of Love",
+      "prompt": "yuki mori",
+      "series": "Farewell to Space Battleship Yamato: In the Name of Love"
+    },
+    {
+      "label": "Yupa — Nausicaä of the Valley of the Wind (BD)",
+      "prompt": "yupa",
+      "series": "Nausicaä of the Valley of the Wind (BD)"
+    },
+    {
+      "label": "Yupa — Nausicaä of the Valley of the Wind (Warriors of the Wind)",
+      "prompt": "yupa",
+      "series": "Nausicaä of the Valley of the Wind (Warriors of the Wind)"
+    },
+    {
+      "label": "Yuri — Dirty Pair (OVA)",
+      "prompt": "yuri",
+      "series": "Dirty Pair (OVA)"
+    },
+    {
+      "label": "Yuri — Dirty Pair: Affair of Nolandia",
+      "prompt": "yuri",
+      "series": "Dirty Pair: Affair of Nolandia"
+    },
+    {
+      "label": "Yuri — Dirty Pair: Project Eden",
+      "prompt": "yuri",
+      "series": "Dirty Pair: Project Eden"
+    },
+    {
+      "label": "Yuria — Cream Lemon Series",
+      "prompt": "yuria",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Yuu Ozaki — Aim for the Ace!: The Movie",
+      "prompt": "yuu ozaki",
+      "series": "Aim for the Ace!: The Movie"
+    },
+    {
+      "label": "Yuuichi Niki — Choujin Densetsu Urotsukidouji Movie",
+      "prompt": "yuuichi niki",
+      "series": "Choujin Densetsu Urotsukidouji Movie"
+    },
+    {
+      "label": "Yuusaku Godai — Maison Ikkoku: Final Chapter",
+      "prompt": "yuusaku godai",
+      "series": "Maison Ikkoku: Final Chapter"
+    },
+    {
+      "label": "Yuusaku Hino — Kimagure Orange Road TV Pilot",
+      "prompt": "yuusaku hino",
+      "series": "Kimagure Orange Road TV Pilot"
+    },
+    {
+      "label": "Zack Hugh — Manie Manie: Neo Tokyo",
+      "prompt": "zack hugh",
+      "series": "Manie Manie: Neo Tokyo"
+    },
+    {
+      "label": "Zack — Cream Lemon Series",
+      "prompt": "zack",
+      "series": "Cream Lemon Series"
+    },
+    {
+      "label": "Zakkaya no Shujin — Night on the Galactic Railroad",
+      "prompt": "zakkaya no shujin",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Zanak — Landlock",
+      "prompt": "zanak",
+      "series": "Landlock"
+    },
+    {
+      "label": "Zanelli — Night on the Galactic Railroad",
+      "prompt": "zanelli",
+      "series": "Night on the Galactic Railroad"
+    },
+    {
+      "label": "Zankan — Battle Royal High School",
+      "prompt": "zankan",
+      "series": "Battle Royal High School"
+    },
+    {
+      "label": "Zeke — Legend of Lyon Flare",
+      "prompt": "zeke",
+      "series": "Legend of Lyon Flare"
+    },
+    {
+      "label": "Zel — Toward the Terra",
+      "prompt": "zel",
+      "series": "Toward the Terra"
+    },
+    {
+      "label": "Zell — Leda: The Fantastic Adventure of Yohko",
+      "prompt": "zell",
+      "series": "Leda: The Fantastic Adventure of Yohko"
+    },
+    {
+      "label": "Zenna Zabi — Mobile Suit Gundam",
+      "prompt": "zenna zabi",
+      "series": "Mobile Suit Gundam"
+    },
+    {
+      "label": "Zhang Fei — Sangokushi",
+      "prompt": "zhang fei",
+      "series": "Sangokushi"
+    },
+    {
+      "label": "Zoll — Captain Harlock Space Pirate",
+      "prompt": "zoll",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Zorba — Captain Harlock Space Pirate",
+      "prompt": "zorba",
+      "series": "Captain Harlock Space Pirate"
+    },
+    {
+      "label": "Zuhl — Voltes V",
+      "prompt": "zuhl",
+      "series": "Voltes V"
+    }
+  ],
+  "designers": [
+    {
+      "label": "Akemi Takada",
+      "prompt": "akemi takada"
+    },
+    {
+      "label": "Akio Sugino",
+      "prompt": "akio sugino"
+    },
+    {
+      "label": "Atsuko Fukushima",
+      "prompt": "atsuko fukushima"
+    },
+    {
+      "label": "Atsuko Nakajima",
+      "prompt": "atsuko nakajima"
+    },
+    {
+      "label": "Atsushi Yamagata",
+      "prompt": "atsushi yamagata"
+    },
+    {
+      "label": "Han Heon-myeong",
+      "prompt": "han heon-myeong"
+    },
+    {
+      "label": "Haruhiko Mikimoto",
+      "prompt": "haruhiko mikimoto"
+    },
+    {
+      "label": "Hayao Miyazaki",
+      "prompt": "hayao miyazaki"
+    },
+    {
+      "label": "Hideki Tamura",
+      "prompt": "hideki tamura"
+    },
+    {
+      "label": "Hiroki Takagi",
+      "prompt": "hiroki takagi"
+    },
+    {
+      "label": "Hiroshi Hamasaki",
+      "prompt": "hiroshi hamasaki"
+    },
+    {
+      "label": "Hiroshi Wagatsuma",
+      "prompt": "hiroshi wagatsuma"
+    },
+    {
+      "label": "Hiroyuki Kitakubo",
+      "prompt": "hiroyuki kitakubo"
+    },
+    {
+      "label": "Hiroyuki Kitazume",
+      "prompt": "hiroyuki kitazume"
+    },
+    {
+      "label": "Indori Bokujou",
+      "prompt": "indori bokujou"
+    },
+    {
+      "label": "Junichi Mihara",
+      "prompt": "junichi mihara"
+    },
+    {
+      "label": "Katsumi Aoshima",
+      "prompt": "katsumi aoshima"
+    },
+    {
+      "label": "Kazuo Komatsubara",
+      "prompt": "kazuo komatsubara"
+    },
+    {
+      "label": "Kazuo Yamazaki",
+      "prompt": "kazuo yamazaki"
+    },
+    {
+      "label": "Kazuto Nakazawa",
+      "prompt": "kazuto nakazawa"
+    },
+    {
+      "label": "Keizo Shimizu",
+      "prompt": "keizo shimizu"
+    },
+    {
+      "label": "Kenichi Oonuki",
+      "prompt": "kenichi oonuki"
+    },
+    {
+      "label": "Kenji Kodama",
+      "prompt": "kenji kodama"
+    },
+    {
+      "label": "Kouichi Usami",
+      "prompt": "kouichi usami"
+    },
+    {
+      "label": "Leiji Matsumoto",
+      "prompt": "leiji matsumoto"
+    },
+    {
+      "label": "Makoto Wada",
+      "prompt": "makoto wada"
+    },
+    {
+      "label": "Masami Suda",
+      "prompt": "masami suda"
+    },
+    {
+      "label": "Masamune Shirow",
+      "prompt": "masamune shirow"
+    },
+    {
+      "label": "Matsuri Okuda",
+      "prompt": "matsuri okuda"
+    },
+    {
+      "label": "Minoru Kibata",
+      "prompt": "minoru kibata"
+    },
+    {
+      "label": "Moribi Murano",
+      "prompt": "moribi murano"
+    },
+    {
+      "label": "Moto Hagio",
+      "prompt": "moto hagio"
+    },
+    {
+      "label": "Mutsumi Inomata",
+      "prompt": "mutsumi inomata"
+    },
+    {
+      "label": "Noboru Furuse",
+      "prompt": "noboru furuse"
+    },
+    {
+      "label": "Nobuteru Yuuki",
+      "prompt": "nobuteru yuuki"
+    },
+    {
+      "label": "Noriyasu Yamauchi",
+      "prompt": "noriyasu yamauchi"
+    },
+    {
+      "label": "Satoshi Urushihara",
+      "prompt": "satoshi urushihara"
+    },
+    {
+      "label": "Shigetaka Kiyoyama",
+      "prompt": "shigetaka kiyoyama"
+    },
+    {
+      "label": "Shingo Araki",
+      "prompt": "shingo araki"
+    },
+    {
+      "label": "Tadashi Shida",
+      "prompt": "tadashi shida"
+    },
+    {
+      "label": "Takao Kodama",
+      "prompt": "takao kodama"
+    },
+    {
+      "label": "Tomonori Kogawa",
+      "prompt": "tomonori kogawa"
+    },
+    {
+      "label": "Toshiki Hirano",
+      "prompt": "toshiki hirano"
+    },
+    {
+      "label": "Toshio Hirata",
+      "prompt": "toshio hirata"
+    },
+    {
+      "label": "Toyoo Ashida",
+      "prompt": "toyoo ashida"
+    },
+    {
+      "label": "Tsukasa Dokite",
+      "prompt": "tsukasa dokite"
+    },
+    {
+      "label": "Yasuhiro Yamauchi",
+      "prompt": "yasuhiro yamauchi"
+    },
+    {
+      "label": "Yasuomi Umetsu",
+      "prompt": "yasuomi umetsu"
+    },
+    {
+      "label": "Yoshiaki Kawajiri",
+      "prompt": "yoshiaki kawajiri"
+    },
+    {
+      "label": "Yoshifumi Kondou",
+      "prompt": "yoshifumi kondou"
+    },
+    {
+      "label": "Yoshikazu Yasuhiko",
+      "prompt": "yoshikazu yasuhiko"
+    },
+    {
+      "label": "Yoshinobu Nishioka",
+      "prompt": "yoshinobu nishioka"
+    },
+    {
+      "label": "Yoshinori Kanada",
+      "prompt": "yoshinori kanada"
+    },
+    {
+      "label": "Yoshitaka Amano",
+      "prompt": "yoshitaka amano"
+    },
+    {
+      "label": "Yoshiyuki Sadamoto",
+      "prompt": "yoshiyuki sadamoto"
+    },
+    {
+      "label": "Yuki Hijiri",
+      "prompt": "yuki hijiri"
+    },
+    {
+      "label": "Yumiko Horazawa",
+      "prompt": "yumiko horazawa"
+    },
+    {
+      "label": "Yuuji Moriyama",
+      "prompt": "yuuji moriyama"
+    }
+  ]
+}

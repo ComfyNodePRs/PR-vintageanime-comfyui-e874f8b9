@@ -1,0 +1,13 @@
+[project]
+name = "vintageanime-comfyui"
+description = "ComfyUI node that builds a VintageAnima caption from series, cast, designer, scan, and quality."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/zetaneko/vintageanime-comfyui"
+
+[tool.comfy]
+PublisherId = "zetaneko"
+DisplayName = "VintageAnima"
